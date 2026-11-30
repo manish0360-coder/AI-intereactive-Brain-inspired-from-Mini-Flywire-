@@ -1,0 +1,26 @@
+ok   valid    V-notrun: check passes
+ok   valid    V-bca: check passes
+         ND: NOT ADMITTED; carried FREQ/ALL+STOP & FREQ/FIRST+STOP; lower bounds R 0.0750 / 0.1187, S 1.0000 / 1.0000
+ok   valid    V-admit: check passes
+         ND: ADMITTED; carried FREQ/ALL+STOP & FREQ/FIRST+STOP; lower bounds R 4.0000 / 4.1875, S 1.0000 / 1.0000
+ok   mutant   carried swapped: caught (C3 ND carried: FREQ/ALL+STOP & FREQ/FIRST+STOP vs FREQ/ALL+STOP & ADOPTED)
+ok   mutant   tuning row metric: caught (C3 ND phase-1 means)
+ok   mutant   tuning row duplicated: caught (C3 ND phase-1 coverage)
+ok   mutant   pruned list altered: caught (C3 ND pruning: 1 pruned)
+ok   mutant   tuning mean altered: caught (C3 ND tuning means)
+ok   mutant   oracle metric: caught (C5 ND FREQ/ALL+STOP means)
+ok   mutant   admission row dropped: caught (C4 ND FREQ/ALL+STOP labels: 3 rows)
+ok   mutant   episodes altered: caught (C4 ND FREQ/ALL+STOP rows well-formed)
+ok   mutant   KNOW arm renamed: caught (C4 ND arms)
+ok   mutant   oracle success lowered: caught (C5 ND oracle success: 0.9)
+ok   mutant   R lower bound altered: caught (C5 ND FREQ/ALL+STOP R lower bound used)
+ok   mutant   percentile altered: caught (C5 ND FREQ/ALL+STOP S percentile bound: 0 vs 0.6)
+ok   mutant   verdict flipped: caught (C5 ND verdict: NOT ADMITTED vs ADMITTED)
+ok   mutant   statement altered: caught (C6 statement: )
+ok   mutant   threshold T2 changed: caught (C1 thresholds: {"T1":0.99,"T2":0.2,"T3":0.5})
+ok   mutant   bootstrap size changed: caught (C1 bootstrap and level)
+ok   mutant   cell order reversed: caught (C1 cell order: NS,ND)
+ok   mutant   NOT RUN with statistics: caught (C2 NS NOT RUN carries no statistic: cell,status,startedAt,pruned,tuning,tuningPhase1)
+ok   mutant   BCa variant tampered: caught (C5 ND FREQ/ALL+STOP R BCa bound: 0.07499999999999996 vs 0.12499999999999996)
+ok   mutant   ADMITTED variant verdict flipped: caught (C5 ND verdict: ADMITTED vs NOT ADMITTED)
+23/23: 3 valid variants pass, 20 mutants caught

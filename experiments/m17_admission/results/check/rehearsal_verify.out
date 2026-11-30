@@ -1,0 +1,9 @@
+M17 independent check (REHEARSAL on a smoke result): 96/96 checks pass
+result rehearsal_smoke_result.json SHA-256 3501274c1440ddeb94fc34c03b3861e115fe1c0046878c0f234ab22101396bc1
+  ND: NOT ADMITTED; carried FREQ/ALL+STOP & FREQ/FIRST+STOP; lower bounds R 0.0000 / 0.0000, S 0.0000 / 0.0000
+  NS: NOT ADMITTED; carried FREQ/ALL+STOP+PERSIST & FREQ/FIRST+STOP+PERSIST; lower bounds R 0.0000 / 0.0000, S 0.0000 / 0.0000
+  note: P ND: KNOW(FREQ/ALL+STOP) equals ORACLE in 4 of 4 admission labels
+  note: P ND: KNOW(FREQ/FIRST+STOP) equals ORACLE in 4 of 4 admission labels
+  note: P NS: KNOW(FREQ/ALL+STOP+PERSIST) equals ORACLE in 4 of 4 admission labels
+  note: P NS: KNOW(FREQ/FIRST+STOP+PERSIST) equals ORACLE in 4 of 4 admission labels
+  statement: NO COMPLETED CELL ADMITTED — ND NOT ADMITTED; NS NOT ADMITTED

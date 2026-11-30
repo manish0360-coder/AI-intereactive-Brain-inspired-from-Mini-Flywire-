@@ -1,0 +1,8 @@
+ND: 26 configurations, budget 0.25 h
+ND: tuning done; carried FREQ/ALL+STOP and FREQ/FIRST+STOP
+ND: COMPLETED in 0.1 min: NOT ADMITTED
+NS: 56 configurations, budget 0.25 h
+NS: tuning done; carried FREQ/ALL+STOP+PERSIST and FREQ/FIRST+STOP+PERSIST
+NS: COMPLETED in 0.4 min: NOT ADMITTED
+statement: NO COMPLETED CELL ADMITTED — ND NOT ADMITTED; NS NOT ADMITTED
+written C:\Users\MANISH~1\AppData\Local\Temp\claude\e1f3cc35b2a8ec1e\a0c43cc2-458d-44d8-99a2-59e96bfdf7a6\scratchpad\m17rehearsal\smoke_result.json (SHA-256 3501274c1440ddeb94fc34c03b3861e115fe1c0046878c0f234ab22101396bc1)

@@ -1,0 +1,3201 @@
+{
+ "m17": true,
+ "domain": "smoke",
+ "startedAt": "2026-11-30T19:19:41.509Z",
+ "parameters": {
+  "M17": {
+   "tuneLabels": 40,
+   "pruneAfter": 10,
+   "pruneFactor": 3,
+   "carried": 2,
+   "admitLabels": 160,
+   "thresholds": {
+    "T1": 0.99,
+    "T2": 0.25,
+    "T3": 0.5
+   },
+   "bootstrap": 10000,
+   "alphaOneSided": 0.0125,
+   "workers": 4,
+   "budgetsHours": {
+    "ND": 6,
+    "NS": 8,
+    "LD": 16,
+    "LS": 18
+   }
+  },
+  "P": {
+   "tune": 3,
+   "pruneAfter": 2,
+   "admit": 4,
+   "budgetsHours": {
+    "ND": 0.25,
+    "NS": 0.25,
+    "LD": 0.5,
+    "LS": 0.5
+   }
+  },
+  "cells": [
+   "ND",
+   "NS"
+  ]
+ },
+ "cells": [
+  {
+   "cell": "ND",
+   "status": "COMPLETED",
+   "startedAt": "2026-11-30T19:19:41.510Z",
+   "pruned": [],
+   "tuning": {
+    "ADOPTED": 11.583333333333334,
+    "ADOPTED+STOP": 9.833333333333334,
+    "NEWEST/FIRST": 10.618055555555555,
+    "NEWEST/FIRST+STOP": 4,
+    "NEWEST/ALL": 10.618055555555555,
+    "NEWEST/ALL+STOP": 4,
+    "WINDOW_w2/FIRST": 10.621527777777779,
+    "WINDOW_w2/FIRST+STOP": 4,
+    "WINDOW_w2/ALL": 10.677083333333334,
+    "WINDOW_w2/ALL+STOP": 4,
+    "WINDOW_w3/FIRST": 10.579861111111112,
+    "WINDOW_w3/FIRST+STOP": 4,
+    "WINDOW_w3/ALL": 10.743055555555555,
+    "WINDOW_w3/ALL+STOP": 4,
+    "WINDOW_w4/FIRST": 10.579861111111112,
+    "WINDOW_w4/FIRST+STOP": 4,
+    "WINDOW_w4/ALL": 10.743055555555555,
+    "WINDOW_w4/ALL+STOP": 4,
+    "FREQ/FIRST": 10.579861111111112,
+    "FREQ/FIRST+STOP": 4,
+    "FREQ/ALL": 10.743055555555555,
+    "FREQ/ALL+STOP": 4,
+    "M15/FIRST": 10.763888888888891,
+    "M15/FIRST+STOP": 4,
+    "M15/ALL": 10.767361111111112,
+    "M15/ALL+STOP": 4
+   },
+   "tuningPhase1": {
+    "ADOPTED": 11.59375,
+    "ADOPTED+STOP": 9.890625,
+    "NEWEST/FIRST": 10.182291666666666,
+    "NEWEST/FIRST+STOP": 4,
+    "NEWEST/ALL": 10.182291666666666,
+    "NEWEST/ALL+STOP": 4,
+    "WINDOW_w2/FIRST": 10.197916666666668,
+    "WINDOW_w2/FIRST+STOP": 4,
+    "WINDOW_w2/ALL": 10.0625,
+    "WINDOW_w2/ALL+STOP": 4,
+    "WINDOW_w3/FIRST": 10.135416666666668,
+    "WINDOW_w3/FIRST+STOP": 4,
+    "WINDOW_w3/ALL": 10.192708333333332,
+    "WINDOW_w3/ALL+STOP": 4,
+    "WINDOW_w4/FIRST": 10.135416666666668,
+    "WINDOW_w4/FIRST+STOP": 4,
+    "WINDOW_w4/ALL": 10.192708333333332,
+    "WINDOW_w4/ALL+STOP": 4,
+    "FREQ/FIRST": 10.135416666666668,
+    "FREQ/FIRST+STOP": 4,
+    "FREQ/ALL": 10.192708333333332,
+    "FREQ/ALL+STOP": 4,
+    "M15/FIRST": 10.411458333333334,
+    "M15/FIRST+STOP": 4,
+    "M15/ALL": 10.229166666666668,
+    "M15/ALL+STOP": 4
+   },
+   "tuningRows": [
+    {
+     "label": "m17adm|smoke|0",
+     "config": "ADOPTED",
+     "excluded": null,
+     "metric": 12.197916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "ADOPTED",
+     "excluded": null,
+     "metric": 10.989583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "ADOPTED+STOP",
+     "excluded": null,
+     "metric": 10.041666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "ADOPTED+STOP",
+     "excluded": null,
+     "metric": 9.739583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/FIRST",
+     "excluded": null,
+     "metric": 10.604166666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/FIRST",
+     "excluded": null,
+     "metric": 9.760416666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/ALL",
+     "excluded": null,
+     "metric": 10.604166666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/ALL",
+     "excluded": null,
+     "metric": 9.760416666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/FIRST",
+     "excluded": null,
+     "metric": 10.895833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/FIRST",
+     "excluded": null,
+     "metric": 9.5,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/ALL",
+     "excluded": null,
+     "metric": 10.6875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/ALL",
+     "excluded": null,
+     "metric": 9.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/FIRST",
+     "excluded": null,
+     "metric": 10.895833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/FIRST",
+     "excluded": null,
+     "metric": 9.375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/ALL",
+     "excluded": null,
+     "metric": 10.59375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/ALL",
+     "excluded": null,
+     "metric": 9.791666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/FIRST",
+     "excluded": null,
+     "metric": 10.895833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/FIRST",
+     "excluded": null,
+     "metric": 9.375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/ALL",
+     "excluded": null,
+     "metric": 10.59375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/ALL",
+     "excluded": null,
+     "metric": 9.791666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/FIRST",
+     "excluded": null,
+     "metric": 10.895833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/FIRST",
+     "excluded": null,
+     "metric": 9.375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/ALL",
+     "excluded": null,
+     "metric": 10.59375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/ALL",
+     "excluded": null,
+     "metric": 9.791666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/FIRST",
+     "excluded": null,
+     "metric": 10.895833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/FIRST",
+     "excluded": null,
+     "metric": 9.927083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/ALL",
+     "excluded": null,
+     "metric": 10.59375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/ALL",
+     "excluded": null,
+     "metric": 9.864583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "ADOPTED",
+     "excluded": null,
+     "metric": 11.5625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "ADOPTED+STOP",
+     "excluded": null,
+     "metric": 9.71875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/FIRST",
+     "excluded": null,
+     "metric": 11.489583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/ALL",
+     "excluded": null,
+     "metric": 11.489583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/FIRST",
+     "excluded": null,
+     "metric": 11.46875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/ALL",
+     "excluded": null,
+     "metric": 11.90625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/FIRST",
+     "excluded": null,
+     "metric": 11.46875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/ALL",
+     "excluded": null,
+     "metric": 11.84375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/FIRST",
+     "excluded": null,
+     "metric": 11.46875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/ALL",
+     "excluded": null,
+     "metric": 11.84375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/FIRST",
+     "excluded": null,
+     "metric": 11.46875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/ALL",
+     "excluded": null,
+     "metric": 11.84375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/FIRST",
+     "excluded": null,
+     "metric": 11.46875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/FIRST+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/ALL",
+     "excluded": null,
+     "metric": 11.84375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/ALL+STOP",
+     "excluded": null,
+     "metric": 4,
+     "cappedEval": 0,
+     "successEval": 1
+    }
+   ],
+   "carried": [
+    "FREQ/ALL+STOP",
+    "FREQ/FIRST+STOP"
+   ],
+   "admissionRows": {
+    "FREQ/ALL+STOP": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "ND",
+      "config": "FREQ/ALL+STOP",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 46.0522,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "ND",
+      "config": "FREQ/ALL+STOP",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 100.4682,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "ND",
+      "config": "FREQ/ALL+STOP",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 30.6765,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "ND",
+      "config": "FREQ/ALL+STOP",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 35.8739,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ],
+    "FREQ/FIRST+STOP": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "ND",
+      "config": "FREQ/FIRST+STOP",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 30.4196,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 112,
+       "firstObsOff": 3,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "ND",
+      "config": "FREQ/FIRST+STOP",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 64.8086,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 111,
+       "firstObsOff": 4,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "ND",
+      "config": "FREQ/FIRST+STOP",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 36.0816,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 112,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "ND",
+      "config": "FREQ/FIRST+STOP",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 29.7161,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 112,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ],
+    "KNOW(FREQ/ALL+STOP)": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "ND",
+      "config": "KNOW(FREQ/ALL+STOP)",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 59.8754,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "ND",
+      "config": "KNOW(FREQ/ALL+STOP)",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 33.0905,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "ND",
+      "config": "KNOW(FREQ/ALL+STOP)",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 33.3625,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "ND",
+      "config": "KNOW(FREQ/ALL+STOP)",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 30.9454,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ],
+    "KNOW(FREQ/FIRST+STOP)": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "ND",
+      "config": "KNOW(FREQ/FIRST+STOP)",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 41.9607,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "ND",
+      "config": "KNOW(FREQ/FIRST+STOP)",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 30.2217,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "ND",
+      "config": "KNOW(FREQ/FIRST+STOP)",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 35.9352,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "ND",
+      "config": "KNOW(FREQ/FIRST+STOP)",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 41.5334,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ],
+    "ORACLE": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "ND",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 11.2581,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "ND",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 11.5176,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "ND",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 11.1036,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "ND",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 11.0157,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ]
+   },
+   "admission": {
+    "cell": "ND",
+    "oracleSuccess": 1,
+    "T1": true,
+    "carried": [
+     {
+      "name": "FREQ/ALL+STOP",
+      "n": 4,
+      "means": {
+       "B": 4,
+       "O": 4,
+       "K": 4
+      },
+      "R": {
+       "estimate": 0,
+       "percentile": 0,
+       "bca": 0,
+       "lower": 0,
+       "B": 10000,
+       "degenerate": true
+      },
+      "S": {
+       "estimate": 0,
+       "percentile": 0,
+       "bca": 0,
+       "lower": 0,
+       "B": 10000,
+       "degenerate": true
+      },
+      "T2": false,
+      "T3": false
+     },
+     {
+      "name": "FREQ/FIRST+STOP",
+      "n": 4,
+      "means": {
+       "B": 4,
+       "O": 4,
+       "K": 4
+      },
+      "R": {
+       "estimate": 0,
+       "percentile": 0,
+       "bca": 0,
+       "lower": 0,
+       "B": 10000,
+       "degenerate": true
+      },
+      "S": {
+       "estimate": 0,
+       "percentile": 0,
+       "bca": 0,
+       "lower": 0,
+       "B": 10000,
+       "degenerate": true
+      },
+      "T2": false,
+      "T3": false
+     }
+    ],
+    "verdict": "NOT ADMITTED"
+   },
+   "minutes": 0.054266666666666664
+  },
+  {
+   "cell": "NS",
+   "status": "COMPLETED",
+   "startedAt": "2026-11-30T19:19:44.767Z",
+   "pruned": [],
+   "tuning": {
+    "MBVI3": 15.8125,
+    "MBVI3+STOP": 12.861111111111112,
+    "MBVI3+PERSIST": 15.770833333333334,
+    "MBVI3+STOP+PERSIST": 13.447916666666666,
+    "ADOPTED": 15.8125,
+    "ADOPTED+STOP": 12.861111111111112,
+    "ADOPTED+PERSIST": 15.770833333333334,
+    "ADOPTED+STOP+PERSIST": 13.447916666666666,
+    "NEWEST/FIRST": 15.753472222222221,
+    "NEWEST/FIRST+STOP": 10.892361111111112,
+    "NEWEST/FIRST+PERSIST": 14.586805555555557,
+    "NEWEST/FIRST+STOP+PERSIST": 5.371527777777779,
+    "NEWEST/ALL": 15.868055555555555,
+    "NEWEST/ALL+STOP": 10.597222222222221,
+    "NEWEST/ALL+PERSIST": 14.586805555555557,
+    "NEWEST/ALL+STOP+PERSIST": 5.371527777777779,
+    "WINDOW_w2/FIRST": 15.253472222222221,
+    "WINDOW_w2/FIRST+STOP": 9.791666666666666,
+    "WINDOW_w2/FIRST+PERSIST": 14.711805555555557,
+    "WINDOW_w2/FIRST+STOP+PERSIST": 5.371527777777779,
+    "WINDOW_w2/ALL": 15.055555555555557,
+    "WINDOW_w2/ALL+STOP": 10.284722222222221,
+    "WINDOW_w2/ALL+PERSIST": 14.798611111111112,
+    "WINDOW_w2/ALL+STOP+PERSIST": 5.371527777777779,
+    "WINDOW_w3/FIRST": 15.270833333333334,
+    "WINDOW_w3/FIRST+STOP": 9.319444444444445,
+    "WINDOW_w3/FIRST+PERSIST": 15.010416666666666,
+    "WINDOW_w3/FIRST+STOP+PERSIST": 5.371527777777779,
+    "WINDOW_w3/ALL": 15.059027777777779,
+    "WINDOW_w3/ALL+STOP": 9.96875,
+    "WINDOW_w3/ALL+PERSIST": 14.815972222222223,
+    "WINDOW_w3/ALL+STOP+PERSIST": 5.371527777777779,
+    "WINDOW_w4/FIRST": 15.270833333333334,
+    "WINDOW_w4/FIRST+STOP": 9.319444444444445,
+    "WINDOW_w4/FIRST+PERSIST": 15.010416666666666,
+    "WINDOW_w4/FIRST+STOP+PERSIST": 5.371527777777779,
+    "WINDOW_w4/ALL": 15.322916666666666,
+    "WINDOW_w4/ALL+STOP": 9.565972222222221,
+    "WINDOW_w4/ALL+PERSIST": 14.815972222222223,
+    "WINDOW_w4/ALL+STOP+PERSIST": 5.371527777777779,
+    "FREQ/FIRST": 15.270833333333334,
+    "FREQ/FIRST+STOP": 9.319444444444445,
+    "FREQ/FIRST+PERSIST": 15.010416666666666,
+    "FREQ/FIRST+STOP+PERSIST": 5.371527777777779,
+    "FREQ/ALL": 15.263888888888888,
+    "FREQ/ALL+STOP": 9.572916666666666,
+    "FREQ/ALL+PERSIST": 14.815972222222223,
+    "FREQ/ALL+STOP+PERSIST": 5.371527777777779,
+    "M15/FIRST": 15.215277777777779,
+    "M15/FIRST+STOP": 9.461805555555555,
+    "M15/FIRST+PERSIST": 15.222222222222223,
+    "M15/FIRST+STOP+PERSIST": 5.371527777777779,
+    "M15/ALL": 15.305555555555557,
+    "M15/ALL+STOP": 9.440972222222221,
+    "M15/ALL+PERSIST": 15.055555555555557,
+    "M15/ALL+STOP+PERSIST": 5.371527777777779
+   },
+   "tuningPhase1": {
+    "MBVI3": 15.520833333333332,
+    "MBVI3+STOP": 12.041666666666668,
+    "MBVI3+PERSIST": 15.557291666666668,
+    "MBVI3+STOP+PERSIST": 13.359375,
+    "ADOPTED": 15.520833333333332,
+    "ADOPTED+STOP": 12.041666666666668,
+    "ADOPTED+PERSIST": 15.557291666666668,
+    "ADOPTED+STOP+PERSIST": 13.359375,
+    "NEWEST/FIRST": 15.442708333333332,
+    "NEWEST/FIRST+STOP": 10.072916666666668,
+    "NEWEST/FIRST+PERSIST": 14.333333333333334,
+    "NEWEST/FIRST+STOP+PERSIST": 5.395833333333334,
+    "NEWEST/ALL": 15.614583333333332,
+    "NEWEST/ALL+STOP": 9.734375,
+    "NEWEST/ALL+PERSIST": 14.333333333333334,
+    "NEWEST/ALL+STOP+PERSIST": 5.395833333333334,
+    "WINDOW_w2/FIRST": 14.729166666666666,
+    "WINDOW_w2/FIRST+STOP": 8.59375,
+    "WINDOW_w2/FIRST+PERSIST": 13.96875,
+    "WINDOW_w2/FIRST+STOP+PERSIST": 5.395833333333334,
+    "WINDOW_w2/ALL": 14.791666666666668,
+    "WINDOW_w2/ALL+STOP": 9.817708333333332,
+    "WINDOW_w2/ALL+PERSIST": 14.203125,
+    "WINDOW_w2/ALL+STOP+PERSIST": 5.395833333333334,
+    "WINDOW_w3/FIRST": 14.838541666666666,
+    "WINDOW_w3/FIRST+STOP": 8.375,
+    "WINDOW_w3/FIRST+PERSIST": 14.416666666666668,
+    "WINDOW_w3/FIRST+STOP+PERSIST": 5.395833333333334,
+    "WINDOW_w3/ALL": 14.536458333333334,
+    "WINDOW_w3/ALL+STOP": 8.776041666666666,
+    "WINDOW_w3/ALL+PERSIST": 14.354166666666668,
+    "WINDOW_w3/ALL+STOP+PERSIST": 5.395833333333334,
+    "WINDOW_w4/FIRST": 14.838541666666666,
+    "WINDOW_w4/FIRST+STOP": 8.375,
+    "WINDOW_w4/FIRST+PERSIST": 14.416666666666668,
+    "WINDOW_w4/FIRST+STOP+PERSIST": 5.395833333333334,
+    "WINDOW_w4/ALL": 15.026041666666668,
+    "WINDOW_w4/ALL+STOP": 9,
+    "WINDOW_w4/ALL+PERSIST": 14.354166666666668,
+    "WINDOW_w4/ALL+STOP+PERSIST": 5.395833333333334,
+    "FREQ/FIRST": 14.838541666666666,
+    "FREQ/FIRST+STOP": 8.375,
+    "FREQ/FIRST+PERSIST": 14.416666666666668,
+    "FREQ/FIRST+STOP+PERSIST": 5.395833333333334,
+    "FREQ/ALL": 14.9375,
+    "FREQ/ALL+STOP": 9.010416666666668,
+    "FREQ/ALL+PERSIST": 14.354166666666668,
+    "FREQ/ALL+STOP+PERSIST": 5.395833333333334,
+    "M15/FIRST": 14.838541666666668,
+    "M15/FIRST+STOP": 8.692708333333334,
+    "M15/FIRST+PERSIST": 14.734375,
+    "M15/FIRST+STOP+PERSIST": 5.395833333333334,
+    "M15/ALL": 15.166666666666668,
+    "M15/ALL+STOP": 8.65625,
+    "M15/ALL+PERSIST": 14.713541666666668,
+    "M15/ALL+STOP+PERSIST": 5.395833333333334
+   },
+   "tuningRows": [
+    {
+     "label": "m17adm|smoke|0",
+     "config": "MBVI3",
+     "excluded": null,
+     "metric": 16.34375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "MBVI3",
+     "excluded": null,
+     "metric": 14.697916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "MBVI3+STOP",
+     "excluded": null,
+     "metric": 12.833333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "MBVI3+STOP",
+     "excluded": null,
+     "metric": 11.25,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "MBVI3+PERSIST",
+     "excluded": null,
+     "metric": 16.40625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "MBVI3+PERSIST",
+     "excluded": null,
+     "metric": 14.708333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "MBVI3+STOP+PERSIST",
+     "excluded": null,
+     "metric": 13.864583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "MBVI3+STOP+PERSIST",
+     "excluded": null,
+     "metric": 12.854166666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "ADOPTED",
+     "excluded": null,
+     "metric": 16.34375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "ADOPTED",
+     "excluded": null,
+     "metric": 14.697916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "ADOPTED+STOP",
+     "excluded": null,
+     "metric": 12.833333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "ADOPTED+STOP",
+     "excluded": null,
+     "metric": 11.25,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "ADOPTED+PERSIST",
+     "excluded": null,
+     "metric": 16.40625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "ADOPTED+PERSIST",
+     "excluded": null,
+     "metric": 14.708333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "ADOPTED+STOP+PERSIST",
+     "excluded": null,
+     "metric": 13.864583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "ADOPTED+STOP+PERSIST",
+     "excluded": null,
+     "metric": 12.854166666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/FIRST",
+     "excluded": null,
+     "metric": 15.71875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/FIRST",
+     "excluded": null,
+     "metric": 15.166666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/FIRST+STOP",
+     "excluded": null,
+     "metric": 10.5,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/FIRST+STOP",
+     "excluded": null,
+     "metric": 9.645833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 14.989583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 13.677083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/ALL",
+     "excluded": null,
+     "metric": 16.145833333333332,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/ALL",
+     "excluded": null,
+     "metric": 15.083333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/ALL+STOP",
+     "excluded": null,
+     "metric": 10.416666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/ALL+STOP",
+     "excluded": null,
+     "metric": 9.052083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/ALL+PERSIST",
+     "excluded": null,
+     "metric": 14.989583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/ALL+PERSIST",
+     "excluded": null,
+     "metric": 13.677083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "NEWEST/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "NEWEST/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/FIRST",
+     "excluded": null,
+     "metric": 15.541666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/FIRST",
+     "excluded": null,
+     "metric": 13.916666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/FIRST+STOP",
+     "excluded": null,
+     "metric": 9.083333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/FIRST+STOP",
+     "excluded": null,
+     "metric": 8.104166666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 14.520833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 13.416666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/ALL",
+     "excluded": null,
+     "metric": 15.489583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/ALL",
+     "excluded": null,
+     "metric": 14.09375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/ALL+STOP",
+     "excluded": null,
+     "metric": 9.197916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/ALL+STOP",
+     "excluded": null,
+     "metric": 10.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.270833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/ALL+PERSIST",
+     "excluded": null,
+     "metric": 13.135416666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w2/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w2/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/FIRST",
+     "excluded": null,
+     "metric": 15.541666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/FIRST",
+     "excluded": null,
+     "metric": 14.135416666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/FIRST+STOP",
+     "excluded": null,
+     "metric": 9.083333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/FIRST+STOP",
+     "excluded": null,
+     "metric": 7.666666666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 15.427083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 13.40625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/ALL",
+     "excluded": null,
+     "metric": 15.489583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/ALL",
+     "excluded": null,
+     "metric": 13.583333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/ALL+STOP",
+     "excluded": null,
+     "metric": 9.197916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/ALL+STOP",
+     "excluded": null,
+     "metric": 8.354166666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.052083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/ALL+PERSIST",
+     "excluded": null,
+     "metric": 13.65625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w3/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w3/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/FIRST",
+     "excluded": null,
+     "metric": 15.541666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/FIRST",
+     "excluded": null,
+     "metric": 14.135416666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/FIRST+STOP",
+     "excluded": null,
+     "metric": 9.083333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/FIRST+STOP",
+     "excluded": null,
+     "metric": 7.666666666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 15.427083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 13.40625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/ALL",
+     "excluded": null,
+     "metric": 15.489583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/ALL",
+     "excluded": null,
+     "metric": 14.5625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/ALL+STOP",
+     "excluded": null,
+     "metric": 9.197916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/ALL+STOP",
+     "excluded": null,
+     "metric": 8.802083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.052083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/ALL+PERSIST",
+     "excluded": null,
+     "metric": 13.65625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "WINDOW_w4/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "WINDOW_w4/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/FIRST",
+     "excluded": null,
+     "metric": 15.541666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/FIRST",
+     "excluded": null,
+     "metric": 14.135416666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/FIRST+STOP",
+     "excluded": null,
+     "metric": 9.083333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/FIRST+STOP",
+     "excluded": null,
+     "metric": 7.666666666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 15.427083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 13.40625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/ALL",
+     "excluded": null,
+     "metric": 15.3125,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/ALL",
+     "excluded": null,
+     "metric": 14.5625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/ALL+STOP",
+     "excluded": null,
+     "metric": 9.21875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/ALL+STOP",
+     "excluded": null,
+     "metric": 8.802083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.052083333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/ALL+PERSIST",
+     "excluded": null,
+     "metric": 13.65625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "FREQ/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "FREQ/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/FIRST",
+     "excluded": null,
+     "metric": 15.3125,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/FIRST",
+     "excluded": null,
+     "metric": 14.364583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/FIRST+STOP",
+     "excluded": null,
+     "metric": 9.114583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/FIRST+STOP",
+     "excluded": null,
+     "metric": 8.270833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 15.697916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 13.770833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/ALL",
+     "excluded": null,
+     "metric": 15.75,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/ALL",
+     "excluded": null,
+     "metric": 14.583333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/ALL+STOP",
+     "excluded": null,
+     "metric": 8.5,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/ALL+STOP",
+     "excluded": null,
+     "metric": 8.8125,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.65625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/ALL+PERSIST",
+     "excluded": null,
+     "metric": 13.770833333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|0",
+     "config": "M15/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.4375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|1",
+     "config": "M15/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.354166666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "MBVI3",
+     "excluded": null,
+     "metric": 16.395833333333332,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "MBVI3+STOP",
+     "excluded": null,
+     "metric": 14.5,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "MBVI3+PERSIST",
+     "excluded": null,
+     "metric": 16.197916666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "MBVI3+STOP+PERSIST",
+     "excluded": null,
+     "metric": 13.625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "ADOPTED",
+     "excluded": null,
+     "metric": 16.395833333333332,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "ADOPTED+STOP",
+     "excluded": null,
+     "metric": 14.5,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "ADOPTED+PERSIST",
+     "excluded": null,
+     "metric": 16.197916666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "ADOPTED+STOP+PERSIST",
+     "excluded": null,
+     "metric": 13.625,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/FIRST",
+     "excluded": null,
+     "metric": 16.375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/FIRST+STOP",
+     "excluded": null,
+     "metric": 12.53125,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 15.09375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/ALL",
+     "excluded": null,
+     "metric": 16.375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/ALL+STOP",
+     "excluded": null,
+     "metric": 12.322916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.09375,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "NEWEST/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/FIRST",
+     "excluded": null,
+     "metric": 16.302083333333332,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/FIRST+STOP",
+     "excluded": null,
+     "metric": 12.1875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 16.197916666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/ALL",
+     "excluded": null,
+     "metric": 15.583333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/ALL+STOP",
+     "excluded": null,
+     "metric": 11.21875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.989583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w2/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/FIRST",
+     "excluded": null,
+     "metric": 16.135416666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/FIRST+STOP",
+     "excluded": null,
+     "metric": 11.208333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 16.197916666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/ALL",
+     "excluded": null,
+     "metric": 16.104166666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/ALL+STOP",
+     "excluded": null,
+     "metric": 12.354166666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.739583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w3/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/FIRST",
+     "excluded": null,
+     "metric": 16.135416666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/FIRST+STOP",
+     "excluded": null,
+     "metric": 11.208333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 16.197916666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/ALL",
+     "excluded": null,
+     "metric": 15.916666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/ALL+STOP",
+     "excluded": null,
+     "metric": 10.697916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.739583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "WINDOW_w4/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/FIRST",
+     "excluded": null,
+     "metric": 16.135416666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/FIRST+STOP",
+     "excluded": null,
+     "metric": 11.208333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 16.197916666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/ALL",
+     "excluded": null,
+     "metric": 15.916666666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/ALL+STOP",
+     "excluded": null,
+     "metric": 10.697916666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.739583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "FREQ/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/FIRST",
+     "excluded": null,
+     "metric": 15.96875,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/FIRST+STOP",
+     "excluded": null,
+     "metric": 11,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/FIRST+PERSIST",
+     "excluded": null,
+     "metric": 16.197916666666668,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/FIRST+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/ALL",
+     "excluded": null,
+     "metric": 15.583333333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/ALL+STOP",
+     "excluded": null,
+     "metric": 11.010416666666666,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/ALL+PERSIST",
+     "excluded": null,
+     "metric": 15.739583333333334,
+     "cappedEval": 0,
+     "successEval": 1
+    },
+    {
+     "label": "m17adm|smoke|2",
+     "config": "M15/ALL+STOP+PERSIST",
+     "excluded": null,
+     "metric": 5.322916666666667,
+     "cappedEval": 0,
+     "successEval": 1
+    }
+   ],
+   "carried": [
+    "FREQ/ALL+STOP+PERSIST",
+    "FREQ/FIRST+STOP+PERSIST"
+   ],
+   "admissionRows": {
+    "FREQ/ALL+STOP+PERSIST": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "NS",
+      "config": "FREQ/ALL+STOP+PERSIST",
+      "excluded": null,
+      "metric": 5.3125,
+      "rawMean": 5.3125,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 57.1074,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "NS",
+      "config": "FREQ/ALL+STOP+PERSIST",
+      "excluded": null,
+      "metric": 5.4375,
+      "rawMean": 5.4375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 124.4228,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "NS",
+      "config": "FREQ/ALL+STOP+PERSIST",
+      "excluded": null,
+      "metric": 5.375,
+      "rawMean": 5.375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 107.1067,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "NS",
+      "config": "FREQ/ALL+STOP+PERSIST",
+      "excluded": null,
+      "metric": 5.239583333333333,
+      "rawMean": 5.239583333333333,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 45.6243,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ],
+    "FREQ/FIRST+STOP+PERSIST": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "NS",
+      "config": "FREQ/FIRST+STOP+PERSIST",
+      "excluded": null,
+      "metric": 5.3125,
+      "rawMean": 5.3125,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 52.8173,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 112,
+       "firstObsOff": 3,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "NS",
+      "config": "FREQ/FIRST+STOP+PERSIST",
+      "excluded": null,
+      "metric": 5.4375,
+      "rawMean": 5.4375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 110.5823,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 111,
+       "firstObsOff": 6,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "NS",
+      "config": "FREQ/FIRST+STOP+PERSIST",
+      "excluded": null,
+      "metric": 5.375,
+      "rawMean": 5.375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 57.2506,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 112,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "NS",
+      "config": "FREQ/FIRST+STOP+PERSIST",
+      "excluded": null,
+      "metric": 5.239583333333333,
+      "rawMean": 5.239583333333333,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 86.259,
+      "diag": {
+       "learnedWorlds": 28,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 112,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ],
+    "KNOW(FREQ/ALL+STOP+PERSIST)": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "NS",
+      "config": "KNOW(FREQ/ALL+STOP+PERSIST)",
+      "excluded": null,
+      "metric": 5.3125,
+      "rawMean": 5.3125,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 54.3524,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "NS",
+      "config": "KNOW(FREQ/ALL+STOP+PERSIST)",
+      "excluded": null,
+      "metric": 5.4375,
+      "rawMean": 5.4375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 51.8907,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "NS",
+      "config": "KNOW(FREQ/ALL+STOP+PERSIST)",
+      "excluded": null,
+      "metric": 5.375,
+      "rawMean": 5.375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 80.6134,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "NS",
+      "config": "KNOW(FREQ/ALL+STOP+PERSIST)",
+      "excluded": null,
+      "metric": 5.239583333333333,
+      "rawMean": 5.239583333333333,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 47.6008,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ],
+    "KNOW(FREQ/FIRST+STOP+PERSIST)": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "NS",
+      "config": "KNOW(FREQ/FIRST+STOP+PERSIST)",
+      "excluded": null,
+      "metric": 5.3125,
+      "rawMean": 5.3125,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 71.9318,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "NS",
+      "config": "KNOW(FREQ/FIRST+STOP+PERSIST)",
+      "excluded": null,
+      "metric": 5.4375,
+      "rawMean": 5.4375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 51.5023,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "NS",
+      "config": "KNOW(FREQ/FIRST+STOP+PERSIST)",
+      "excluded": null,
+      "metric": 5.375,
+      "rawMean": 5.375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 46.8808,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "NS",
+      "config": "KNOW(FREQ/FIRST+STOP+PERSIST)",
+      "excluded": null,
+      "metric": 5.239583333333333,
+      "rawMean": 5.239583333333333,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 52.6674,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ],
+    "ORACLE": [
+     {
+      "label": "m17adm|smoke|1000",
+      "cell": "NS",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 5.3125,
+      "rawMean": 5.3125,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 19.4149,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1001",
+      "cell": "NS",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 5.4375,
+      "rawMean": 5.4375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 11.8742,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1002",
+      "cell": "NS",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 5.375,
+      "rawMean": 5.375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 12.6979,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     },
+     {
+      "label": "m17adm|smoke|1003",
+      "cell": "NS",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 5.239583333333333,
+      "rawMean": 5.239583333333333,
+      "episodes": 96,
+      "cappedEval": 0,
+      "cappedWarm": 0,
+      "successEval": 1,
+      "ms": 11.068,
+      "diag": {
+       "learnedWorlds": 0,
+       "enteredWrongOrTied": 0,
+       "stepsWrongOrTied": 0,
+       "firstObs": 0,
+       "firstObsOff": 0,
+       "stopNotActivated": 0
+      }
+     }
+    ]
+   },
+   "admission": {
+    "cell": "NS",
+    "oracleSuccess": 1,
+    "T1": true,
+    "carried": [
+     {
+      "name": "FREQ/ALL+STOP+PERSIST",
+      "n": 4,
+      "means": {
+       "B": 5.341145833333333,
+       "O": 5.341145833333333,
+       "K": 5.341145833333333
+      },
+      "R": {
+       "estimate": 0,
+       "percentile": 0,
+       "bca": 0,
+       "lower": 0,
+       "B": 10000,
+       "degenerate": true
+      },
+      "S": {
+       "estimate": 0,
+       "percentile": 0,
+       "bca": 0,
+       "lower": 0,
+       "B": 10000,
+       "degenerate": true
+      },
+      "T2": false,
+      "T3": false
+     },
+     {
+      "name": "FREQ/FIRST+STOP+PERSIST",
+      "n": 4,
+      "means": {
+       "B": 5.341145833333333,
+       "O": 5.341145833333333,
+       "K": 5.341145833333333
+      },
+      "R": {
+       "estimate": 0,
+       "percentile": 0,
+       "bca": 0,
+       "lower": 0,
+       "B": 10000,
+       "degenerate": true
+      },
+      "S": {
+       "estimate": 0,
+       "percentile": 0,
+       "bca": 0,
+       "lower": 0,
+       "B": 10000,
+       "degenerate": true
+      },
+      "T2": false,
+      "T3": false
+     }
+    ],
+    "verdict": "NOT ADMITTED"
+   },
+   "minutes": 0.4230333333333333
+  }
+ ],
+ "statement": "NO COMPLETED CELL ADMITTED — ND NOT ADMITTED; NS NOT ADMITTED",
+ "finishedAt": "2026-11-30T19:20:10.162Z"
+}
