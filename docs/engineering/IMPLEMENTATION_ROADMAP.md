@@ -27,7 +27,7 @@ flowchart LR
   M9 --> M10
 ```
 
-## Status against evidence (2026-11-17; M15 and M16 added 2026-11-21)
+## Status against evidence (2026-11-17; M15 and M16 added 2026-11-21; M17 added 2026-12-01)
 
 The capability targets, in the owner's order of priority (Decision 8), and where the evidence stands. They are
 research targets, not modules to add.
@@ -53,6 +53,7 @@ research targets, not modules to add.
 | CF-06 belief about whether a change reverses | **Done: SUPPORTED — CONSISTENT; adopted (AD-13).** Learning the rate is not admitted by E5 |
 | M15 calibrated adaptive belief tracking and change detection (`experiments/m15_uncertainty/`) | **Done and CLOSED (2026-11-21): POOLED CALIBRATION AND CHANGE DETECTION SHOWN (development-selected h = 0.01), IN CLOSED-LOOP BEHAVIOUR; CALIBRATION ACROSS CONDITIONS NOT SHOWN** (SPARSE materially failed). Bayesian superiority over the tuned window baseline NOT SHOWN; the original h = 0.05 failed pooled calibration. Run once; independent check 38/38. No change to the agent (AD-13). Not to be rerun, revised, optimized or reopened |
 | M16 integration (`experiments/m16_integration/`) | **Design-stage finding, not a frozen experiment or confirmatory result** (accepted 2026-11-21): the integration gate is not run. No advantage for relational knowledge over strong simple rules is established; small deterministic worlds are not discriminative enough (`FINDING.md`) |
+| M17 task-admission screen (`experiments/m17_admission/`) | **Done and CLOSED (2026-12-01):** all four cells (24 or 96 nodes × deterministic or noisy moves, on the signposted family) **NOT ADMITTED** under the frozen admission criteria. Independent check 194/194; the capability oracle matched the full oracle on 640/640 admission labels. No meaningful capability gap was demonstrated; the signposted family is exhausted for scale and stochasticity. Descriptively (tuning labels, not gated), simple relational strategies with STOP, and PERSIST under noise, matched the oracle even at 96 nodes. This does not establish that cognitive mechanisms are generally unnecessary or ineffective (`RESULTS.md`) |
 | M1 stronger baselines | Partly done: Dyna-Q+ with a count model built and used |
 | M4, M5, M6, M7, M8, L1, M9, M10 | Unchanged below; M5/M6 still need their tasks admitted first |
 
@@ -71,6 +72,9 @@ beat knowledge-guided exploration) show that the current worlds cannot tell the 
 - **The numerical thresholds are not set.** They are to be specified in the next task-design proposal and declared
   before any development label is used, never chosen from results.
 - **When mechanism work resumes:** only on an admitted task, and only for the capability that task's gap names.
+- **First screen done (M17, closed 2026-12-01).** Scale and stochastic movement on the signposted family: no cell
+  admitted. The levers "scale" and "stochastic moves" are exhausted for this family. Any next admission screen needs a
+  new task family whose cues are informative but not sufficient. It would be a new proposal, on the owner's word.
 
 ### CF-06 — learning how often changes reverse (as first planned)
 
