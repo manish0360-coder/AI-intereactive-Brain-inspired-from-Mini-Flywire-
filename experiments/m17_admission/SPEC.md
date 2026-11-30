@@ -1,7 +1,8 @@
 # M17 — Task-admission screen: specification
 
-**Status:** FREEZE CANDIDATE (2026-11-30), not frozen. The driver refuses to run until this line reads FROZEN, this file
-and PINS.json match SPEC.sha256, and the pre-tuning gate has passed on these pins.
+**Status:** FROZEN (2026-11-30, on the owner's word "Apply fixes, then freeze"; build `03f7b9c`, freeze in the commit
+after it). The driver refuses to run unless this file and PINS.json match SPEC.sha256 and the pre-tuning gate has
+passed on these pins. Changes after this point are dated amendments only.
 
 **Design:** `PROPOSAL.md` revision 1, after one independent adversarial review (`review/GEMINI_REVIEW.md`) and one
 bounded correction pass (`review/CORRECTION_LEDGER.md`). This document fixes the implementation. Where the two differ,
@@ -228,7 +229,7 @@ property or agent rule changed.
 
 ## 11. Next steps (each on the owner's word)
 
-1. **The freeze commit:** the build (task A1, the admission agent, tests), this SPEC with its status set to FROZEN,
+1. **Done:** build `03f7b9c`, then the freeze commit. The freeze commit as first planned: the build (task A1, the admission agent, tests), this SPEC with its status set to FROZEN,
    SPEC.sha256 (SPEC.md and PINS.json), the gate result, and the line `experiments/m17_admission/** -text` in
    `.gitattributes`.
 2. **The independent check,** written after the freeze and before the run: `results/check/verify_m17.mjs`, which
