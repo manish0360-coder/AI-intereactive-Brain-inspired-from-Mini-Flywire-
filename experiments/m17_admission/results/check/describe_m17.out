@@ -1,0 +1,219 @@
+1. run: 2026-11-30T19:35:42.701Z -> 2026-11-30T20:05:10.276Z; statement: NO COMPLETED CELL ADMITTED — ND NOT ADMITTED; NS NOT ADMITTED; LD NOT ADMITTED; LS NOT ADMITTED
+  ND: COMPLETED, 0.7 min; 26 configurations, 0 pruned, carried FREQ/ALL+STOP & M15/ALL+STOP
+  NS: COMPLETED, 7.1 min; 56 configurations, 0 pruned, carried FREQ/ALL+STOP+PERSIST & FREQ/FIRST+STOP+PERSIST
+  LD: COMPLETED, 3.0 min; 26 configurations, 14 pruned, carried M15/FIRST+STOP & NEWEST/ALL+STOP
+  LS: COMPLETED, 18.6 min; 56 configurations, 44 pruned, carried NEWEST/ALL+STOP+PERSIST & NEWEST/FIRST+STOP+PERSIST
+
+2. admission (160 labels): mean steps per evaluation episode (metric), oracle success, capped evaluation episodes per arm
+  ND: oracle mean 4.0000, oracle success 1.000000, T1 pass; verdict NOT ADMITTED
+    FREQ/ALL+STOP                B 4.0009  K 4.0000  R 0.0002 (lower 0.0000; percentile 0.0000, BCa 0.0000)  S 1.0000 (lower 0.0000)  T2 fail  T3 fail
+    M15/ALL+STOP                 B 4.0000  K 4.0000  R 0.0000 (lower 0.0000; percentile 0.0000, BCa 0.0000, degenerate)  S 0.0000 (lower 0.0000)  T2 fail  T3 fail
+    FREQ/ALL+STOP                      capped 0; labels at exactly the oracle mean 159 of 160
+    M15/ALL+STOP                       capped 0; labels at exactly the oracle mean 160 of 160
+    KNOW(FREQ/ALL+STOP)                capped 0; labels at exactly the oracle mean 160 of 160
+    KNOW(M15/ALL+STOP)                 capped 0; labels at exactly the oracle mean 160 of 160
+    ORACLE                             capped 0; labels at exactly the oracle mean 160 of 160
+  NS: oracle mean 5.3486, oracle success 1.000000, T1 pass; verdict NOT ADMITTED
+    FREQ/ALL+STOP+PERSIST        B 5.3499  K 5.3486  R 0.0002 (lower 0.0000; percentile 0.0000, BCa 0.0000)  S 1.0000 (lower 0.0000)  T2 fail  T3 fail
+    FREQ/FIRST+STOP+PERSIST      B 5.3486  K 5.3486  R 0.0000 (lower 0.0000; percentile 0.0000, BCa 0.0000, degenerate)  S 0.0000 (lower 0.0000)  T2 fail  T3 fail
+    FREQ/ALL+STOP+PERSIST              capped 0; labels at exactly the oracle mean 159 of 160
+    FREQ/FIRST+STOP+PERSIST            capped 0; labels at exactly the oracle mean 160 of 160
+    KNOW(FREQ/ALL+STOP+PERSIST)        capped 0; labels at exactly the oracle mean 160 of 160
+    KNOW(FREQ/FIRST+STOP+PERSIST)      capped 0; labels at exactly the oracle mean 160 of 160
+    ORACLE                             capped 0; labels at exactly the oracle mean 160 of 160
+  LD: oracle mean 4.0000, oracle success 1.000000, T1 pass; verdict NOT ADMITTED
+    M15/FIRST+STOP               B 4.1415  K 4.0000  R 0.0354 (lower 0.0000; percentile 0.0000, BCa 0.0071)  S 1.0000 (lower 0.0000)  T2 fail  T3 fail
+    NEWEST/ALL+STOP              B 4.0000  K 4.0000  R 0.0000 (lower 0.0000; percentile 0.0000, BCa 0.0000, degenerate)  S 0.0000 (lower 0.0000)  T2 fail  T3 fail
+    M15/FIRST+STOP                     capped 0; labels at exactly the oracle mean 157 of 160
+    NEWEST/ALL+STOP                    capped 0; labels at exactly the oracle mean 160 of 160
+    KNOW(M15/FIRST+STOP)               capped 0; labels at exactly the oracle mean 160 of 160
+    KNOW(NEWEST/ALL+STOP)              capped 0; labels at exactly the oracle mean 160 of 160
+    ORACLE                             capped 0; labels at exactly the oracle mean 160 of 160
+  LS: oracle mean 5.3208, oracle success 1.000000, T1 pass; verdict NOT ADMITTED
+    NEWEST/ALL+STOP+PERSIST      B 5.3208  K 5.3208  R 0.0000 (lower 0.0000; percentile 0.0000, BCa 0.0000, degenerate)  S 0.0000 (lower 0.0000)  T2 fail  T3 fail
+    NEWEST/FIRST+STOP+PERSIST    B 5.3208  K 5.3208  R 0.0000 (lower 0.0000; percentile 0.0000, BCa 0.0000, degenerate)  S 0.0000 (lower 0.0000)  T2 fail  T3 fail
+    NEWEST/ALL+STOP+PERSIST            capped 0; labels at exactly the oracle mean 160 of 160
+    NEWEST/FIRST+STOP+PERSIST          capped 0; labels at exactly the oracle mean 160 of 160
+    KNOW(NEWEST/ALL+STOP+PERSIST)      capped 0; labels at exactly the oracle mean 160 of 160
+    KNOW(NEWEST/FIRST+STOP+PERSIST)    capped 0; labels at exactly the oracle mean 160 of 160
+    ORACLE                             capped 0; labels at exactly the oracle mean 160 of 160
+
+3. diagnostics of the carried configurations on the admission labels (sums over 160 labels x 16 evaluation worlds)
+  ND FREQ/ALL+STOP                evaluation worlds entered with a wrong or tied route kind 3 of 2560; warm-up+evaluation worlds learned from 4480; capped warm-up episodes 0; STOP not activated in 0 worlds
+  ND M15/ALL+STOP                 evaluation worlds entered with a wrong or tied route kind 0 of 2560; warm-up+evaluation worlds learned from 4480; capped warm-up episodes 0; STOP not activated in 0 worlds
+  NS FREQ/ALL+STOP+PERSIST        evaluation worlds entered with a wrong or tied route kind 5 of 2560; warm-up+evaluation worlds learned from 4480; capped warm-up episodes 0; STOP not activated in 0 worlds
+  NS FREQ/FIRST+STOP+PERSIST      evaluation worlds entered with a wrong or tied route kind 0 of 2560; warm-up+evaluation worlds learned from 4480; capped warm-up episodes 0; STOP not activated in 0 worlds; FIRST observations from off-route places 292 of 17841 (0.016)
+  LD M15/FIRST+STOP               evaluation worlds entered with a wrong or tied route kind 22 of 2560; warm-up+evaluation worlds learned from 4480; capped warm-up episodes 0; STOP not activated in 0 worlds; FIRST observations from off-route places 771 of 17847 (0.043)
+  LD NEWEST/ALL+STOP              evaluation worlds entered with a wrong or tied route kind 0 of 2560; warm-up+evaluation worlds learned from 4480; capped warm-up episodes 0; STOP not activated in 0 worlds
+  LS NEWEST/ALL+STOP+PERSIST      evaluation worlds entered with a wrong or tied route kind 0 of 2560; warm-up+evaluation worlds learned from 4480; capped warm-up episodes 0; STOP not activated in 0 worlds
+  LS NEWEST/FIRST+STOP+PERSIST    evaluation worlds entered with a wrong or tied route kind 0 of 2560; warm-up+evaluation worlds learned from 4480; capped warm-up episodes 0; STOP not activated in 0 worlds; FIRST observations from off-route places 579 of 17865 (0.032)
+
+4. tuning: every configuration, mean steps per evaluation episode (40 tuning labels; pruned configurations: phase-1 mean over 10 labels, marked *)
+  ND (oracle 4.0000):
+        4.000   NEWEST/FIRST+STOP
+        4.000   NEWEST/ALL+STOP
+        4.000   WINDOW_w2/FIRST+STOP
+        4.000   WINDOW_w2/ALL+STOP
+        4.000   WINDOW_w3/ALL+STOP
+        4.000   WINDOW_w4/ALL+STOP
+        4.000   FREQ/ALL+STOP
+        4.000   M15/FIRST+STOP
+        4.000   M15/ALL+STOP
+        4.034   WINDOW_w3/FIRST+STOP
+        4.034   WINDOW_w4/FIRST+STOP
+        4.034   FREQ/FIRST+STOP
+        9.679   ADOPTED+STOP
+       11.059   WINDOW_w3/FIRST
+       11.061   WINDOW_w4/FIRST
+       11.061   FREQ/FIRST
+       11.061   WINDOW_w3/ALL
+       11.068   WINDOW_w2/FIRST
+       11.071   WINDOW_w4/ALL
+       11.075   FREQ/ALL
+       11.076   NEWEST/FIRST
+       11.076   NEWEST/ALL
+       11.083   M15/FIRST
+       11.085   WINDOW_w2/ALL
+       11.087   M15/ALL
+       11.868   ADOPTED
+  NS (oracle 5.3486):
+        5.355   NEWEST/FIRST+STOP+PERSIST
+        5.355   NEWEST/ALL+STOP+PERSIST
+        5.355   WINDOW_w2/FIRST+STOP+PERSIST
+        5.355   WINDOW_w2/ALL+STOP+PERSIST
+        5.355   WINDOW_w3/FIRST+STOP+PERSIST
+        5.355   WINDOW_w3/ALL+STOP+PERSIST
+        5.355   WINDOW_w4/FIRST+STOP+PERSIST
+        5.355   WINDOW_w4/ALL+STOP+PERSIST
+        5.355   FREQ/FIRST+STOP+PERSIST
+        5.355   FREQ/ALL+STOP+PERSIST
+        5.355   M15/FIRST+STOP+PERSIST
+        5.355   M15/ALL+STOP+PERSIST
+        9.572   WINDOW_w4/FIRST+STOP
+        9.572   FREQ/FIRST+STOP
+        9.598   WINDOW_w3/FIRST+STOP
+        9.647   M15/FIRST+STOP
+        9.738   FREQ/ALL+STOP
+        9.738   M15/ALL+STOP
+        9.747   WINDOW_w4/ALL+STOP
+        9.841   WINDOW_w3/ALL+STOP
+        9.986   WINDOW_w2/FIRST+STOP
+       10.257   WINDOW_w2/ALL+STOP
+       10.748   NEWEST/ALL+STOP
+       11.172   NEWEST/FIRST+STOP
+       13.036   MBVI3+STOP+PERSIST
+       13.036   ADOPTED+STOP+PERSIST
+       13.172   ADOPTED+STOP
+       13.239   MBVI3+STOP
+       15.091   WINDOW_w3/ALL+PERSIST
+       15.091   WINDOW_w4/ALL+PERSIST
+       15.091   FREQ/ALL+PERSIST
+       15.091   M15/ALL+PERSIST
+       15.092   WINDOW_w2/ALL+PERSIST
+       15.133   WINDOW_w3/FIRST+PERSIST
+       15.133   WINDOW_w4/FIRST+PERSIST
+       15.133   FREQ/FIRST+PERSIST
+       15.137   NEWEST/FIRST+PERSIST
+       15.137   NEWEST/ALL+PERSIST
+       15.142   WINDOW_w2/FIRST+PERSIST
+       15.152   M15/FIRST+PERSIST
+       15.728   M15/FIRST
+       15.753   FREQ/ALL
+       15.759   WINDOW_w4/ALL
+       15.790   WINDOW_w3/ALL
+       15.806   M15/ALL
+       15.819   WINDOW_w4/FIRST
+       15.819   FREQ/FIRST
+       15.823   WINDOW_w3/FIRST
+       15.847   WINDOW_w2/FIRST
+       15.881   NEWEST/ALL
+       15.914   WINDOW_w2/ALL
+       15.988   NEWEST/FIRST
+       16.049   MBVI3+PERSIST
+       16.049   ADOPTED+PERSIST
+       16.381   ADOPTED
+       16.382   MBVI3
+  LD (oracle 4.0000):
+        4.000   NEWEST/FIRST+STOP
+        4.000   NEWEST/ALL+STOP
+        4.000   WINDOW_w3/ALL+STOP
+        4.000   M15/FIRST+STOP
+        4.003   M15/ALL+STOP
+        4.017   WINDOW_w2/FIRST+STOP
+        4.067   WINDOW_w2/ALL+STOP
+        4.141   WINDOW_w4/ALL+STOP
+        4.488   WINDOW_w3/FIRST+STOP
+        4.532   WINDOW_w4/FIRST+STOP
+        4.536   FREQ/FIRST+STOP
+        4.553   FREQ/ALL+STOP
+       21.298*  ADOPTED+STOP
+       33.041*  NEWEST/FIRST
+       33.041*  NEWEST/ALL
+       33.234*  WINDOW_w4/ALL
+       33.377*  FREQ/ALL
+       33.417*  FREQ/FIRST
+       33.506*  M15/FIRST
+       33.531*  WINDOW_w4/FIRST
+       33.535*  WINDOW_w3/FIRST
+       33.576*  M15/ALL
+       33.652*  WINDOW_w2/ALL
+       33.683*  WINDOW_w3/ALL
+       33.699*  WINDOW_w2/FIRST
+       35.426*  ADOPTED
+  LS (oracle 5.3208):
+        5.354   NEWEST/FIRST+STOP+PERSIST
+        5.354   NEWEST/ALL+STOP+PERSIST
+        5.354   WINDOW_w2/FIRST+STOP+PERSIST
+        5.354   WINDOW_w2/ALL+STOP+PERSIST
+        5.369   M15/ALL+STOP+PERSIST
+        5.400   WINDOW_w4/ALL+STOP+PERSIST
+        5.401   FREQ/ALL+STOP+PERSIST
+        5.412   M15/FIRST+STOP+PERSIST
+        5.943   WINDOW_w4/FIRST+STOP+PERSIST
+        5.943   FREQ/FIRST+STOP+PERSIST
+        6.009   WINDOW_w3/ALL+STOP+PERSIST
+        6.072   WINDOW_w3/FIRST+STOP+PERSIST
+       18.138*  M15/ALL+STOP
+       19.091*  WINDOW_w4/FIRST+STOP
+       19.091*  FREQ/FIRST+STOP
+       19.318*  FREQ/ALL+STOP
+       19.639*  WINDOW_w4/ALL+STOP
+       19.651*  M15/FIRST+STOP
+       19.946*  WINDOW_w3/FIRST+STOP
+       20.932*  WINDOW_w2/FIRST+STOP
+       21.750*  WINDOW_w3/ALL+STOP
+       23.132*  WINDOW_w2/ALL+STOP
+       25.406*  NEWEST/FIRST+STOP
+       26.100*  NEWEST/ALL+STOP
+       28.343*  MBVI3+STOP+PERSIST
+       28.343*  ADOPTED+STOP+PERSIST
+       29.215*  MBVI3+STOP
+       29.215*  ADOPTED+STOP
+       43.647*  NEWEST/FIRST+PERSIST
+       43.647*  NEWEST/ALL+PERSIST
+       44.422*  WINDOW_w2/ALL+PERSIST
+       44.664*  M15/ALL+PERSIST
+       44.728*  FREQ/ALL+PERSIST
+       44.856*  WINDOW_w4/ALL+PERSIST
+       44.928*  FREQ/FIRST+PERSIST
+       45.046*  WINDOW_w3/FIRST+PERSIST
+       45.046*  WINDOW_w4/FIRST+PERSIST
+       45.291*  WINDOW_w2/FIRST+PERSIST
+       45.364*  WINDOW_w3/ALL+PERSIST
+       45.719*  M15/FIRST+PERSIST
+       46.968*  WINDOW_w3/FIRST
+       47.035*  MBVI3+PERSIST
+       47.035*  ADOPTED+PERSIST
+       47.178*  M15/ALL
+       47.516*  WINDOW_w4/FIRST
+       47.516*  FREQ/FIRST
+       47.605*  FREQ/ALL
+       47.732*  NEWEST/FIRST
+       47.750*  WINDOW_w4/ALL
+       47.831*  NEWEST/ALL
+       47.956*  WINDOW_w2/FIRST
+       48.256*  MBVI3
+       48.256*  ADOPTED
+       48.341*  M15/FIRST
+       48.416*  WINDOW_w3/ALL
+       48.688*  WINDOW_w2/ALL

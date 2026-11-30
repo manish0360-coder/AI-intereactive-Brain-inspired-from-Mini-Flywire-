@@ -1,0 +1,15 @@
+M17 independent check: 194/194 checks pass
+result m17_result.json SHA-256 9ae0f0c66e997f35920fd70d1bc5f45a66ad5398ed24f2c90982863421fee7ef
+  ND: NOT ADMITTED; carried FREQ/ALL+STOP & M15/ALL+STOP; lower bounds R 0.0000 / 0.0000, S 0.0000 / 0.0000
+  NS: NOT ADMITTED; carried FREQ/ALL+STOP+PERSIST & FREQ/FIRST+STOP+PERSIST; lower bounds R 0.0000 / 0.0000, S 0.0000 / 0.0000
+  LD: NOT ADMITTED; carried M15/FIRST+STOP & NEWEST/ALL+STOP; lower bounds R 0.0000 / 0.0000, S 0.0000 / 0.0000
+  LS: NOT ADMITTED; carried NEWEST/ALL+STOP+PERSIST & NEWEST/FIRST+STOP+PERSIST; lower bounds R 0.0000 / 0.0000, S 0.0000 / 0.0000
+  note: P ND: KNOW(FREQ/ALL+STOP) equals ORACLE in 160 of 160 admission labels
+  note: P ND: KNOW(M15/ALL+STOP) equals ORACLE in 160 of 160 admission labels
+  note: P NS: KNOW(FREQ/ALL+STOP+PERSIST) equals ORACLE in 160 of 160 admission labels
+  note: P NS: KNOW(FREQ/FIRST+STOP+PERSIST) equals ORACLE in 160 of 160 admission labels
+  note: P LD: KNOW(M15/FIRST+STOP) equals ORACLE in 160 of 160 admission labels
+  note: P LD: KNOW(NEWEST/ALL+STOP) equals ORACLE in 160 of 160 admission labels
+  note: P LS: KNOW(NEWEST/ALL+STOP+PERSIST) equals ORACLE in 160 of 160 admission labels
+  note: P LS: KNOW(NEWEST/FIRST+STOP+PERSIST) equals ORACLE in 160 of 160 admission labels
+  statement: NO COMPLETED CELL ADMITTED — ND NOT ADMITTED; NS NOT ADMITTED; LD NOT ADMITTED; LS NOT ADMITTED
