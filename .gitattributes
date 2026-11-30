@@ -244,3 +244,8 @@ experiments/m15_uncertainty/** -text
 # M16-INTEGRATION (a design-stage finding: design calculations only, not a frozen experiment): proposal_inputs/SHA256SUMS
 # cites the calculation scripts and outputs over exact bytes. The legacy experiments/m16/ record is deliberately NOT covered.
 experiments/m16_integration/** -text
+
+# M17-ADMISSION (task-admission screen): the driver checks SPEC.sha256 and PINS.json over exact bytes, the gate result
+# cites the pins' hash, and the review package and Gemini's review are cited by hash. The legacy experiments/m17/ record
+# is deliberately NOT covered.
+experiments/m17_admission/** -text

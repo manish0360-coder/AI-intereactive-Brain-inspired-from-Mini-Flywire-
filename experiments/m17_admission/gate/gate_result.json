@@ -1,0 +1,75 @@
+{
+ "gate": "M17 pre-tuning gate V1-V4",
+ "labels": [
+  "m17adm|test|0",
+  "m17adm|test|1",
+  "m17adm|test|2",
+  "m17adm|test|3",
+  "m17adm|test|4"
+ ],
+ "checks": [
+  {
+   "name": "V1 N = 24: KNOW(STOP) = ORACLE, identical traces",
+   "ok": true,
+   "detail": "140 of 140 worlds"
+  },
+  {
+   "name": "V3 N = 24: MBVI3 = ADOPTED at p = 1, identical traces",
+   "ok": true,
+   "detail": "140 of 140 worlds"
+  },
+  {
+   "name": "V1 N = 96: KNOW(STOP) = ORACLE, identical traces",
+   "ok": true,
+   "detail": "140 of 140 worlds"
+  },
+  {
+   "name": "V3 N = 96: MBVI3 = ADOPTED at p = 1, identical traces",
+   "ok": true,
+   "detail": "140 of 140 worlds"
+  },
+  {
+   "name": "V2 N = 24: KNOW(STOP + PERSIST) = ORACLE at p = 0.75, identical traces",
+   "ok": true,
+   "detail": "140 of 140 worlds, 30 episodes per evaluation world"
+  },
+  {
+   "name": "V2 N = 24: v3 change detection exercised (at least one \"worse\" reset)",
+   "ok": true,
+   "detail": "3 resets"
+  },
+  {
+   "name": "V2 N = 96: KNOW(STOP + PERSIST) = ORACLE at p = 0.75, identical traces",
+   "ok": true,
+   "detail": "140 of 140 worlds, 30 episodes per evaluation world"
+  },
+  {
+   "name": "V2 N = 96: v3 change detection exercised (at least one \"worse\" reset)",
+   "ok": true,
+   "detail": "6 resets"
+  },
+  {
+   "name": "V4a: STOP and PERSIST off, M15 belief, FIRST unit = the existing belief agent (traces and absorbed observations)",
+   "ok": true,
+   "detail": "140 of 140 worlds"
+  },
+  {
+   "name": "V4b p = 1: STOP changes nothing before the first goal-reaching episode",
+   "ok": true,
+   "detail": "80 of 80 worlds"
+  },
+  {
+   "name": "V4c p = 1: PERSIST changes nothing when no move fails",
+   "ok": true,
+   "detail": "80 of 80 worlds"
+  },
+  {
+   "name": "V4b p = 0.75: STOP changes nothing before the first goal-reaching episode",
+   "ok": true,
+   "detail": "80 of 80 worlds"
+  }
+ ],
+ "passed": true,
+ "pinsSha256": "a5636f9daacb0a510636cb95977845da70f39778356fd49206de343072ffd1a8",
+ "at": "2026-11-30T18:16:06.785Z"
+}

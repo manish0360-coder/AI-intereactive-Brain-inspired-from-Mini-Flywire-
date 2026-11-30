@@ -5,15 +5,15 @@ Results are recorded in [`docs/VERIFICATION_STATUS.md`](../VERIFICATION_STATUS.m
 [`docs/COGNITIVE_MILESTONE_ROADMAP.md`](../COGNITIVE_MILESTONE_ROADMAP.md) (testbed gates); this file records where
 work stands. Document index: [`docs/README.md`](../README.md).
 
-**Last updated:** 2026-11-22
+**Last updated:** 2026-11-30
 
 ## Repository
 
 | Item | State |
 |---|---|
-| GitHub `main` | `52c5f23` (the M15 closure), pushed 2026-11-21 on the owner's explicit approval ("Yes, push them") as a fast-forward of 5 commits from `fd18489`: `b692ed5` M15 build, `77edfe7` freeze, `7baec46` independent check, `9874d14` results, `52c5f23` closure. A fresh GitHub clone (HTTP/1.1, `core.autocrlf=true`, clean tree) verified M15's `SPEC.sha256` 3/3 and `results/SHA256SUMS` 13/13 (result `df9e2730…`), M13's and M14's `SPEC.sha256`, and the pins of M13, M14 and M15. No tags added (25). Before that: `fd18489` (the M14 erratum), pushed 2026-11-18 on the owner's delegated word ("if you think push is needed for previous commit then do it otherwise proceed") as a fast-forward of 5 commits from `603539a`: `73ce604` push record, `799bca2` M14 build, `01f68da` M14 freeze, `b8fea5b` M14 results, `fd18489` erratum. A fresh GitHub clone (over HTTP/1.1, after the first attempt hit an HTTP/2 network error) verified M14's `SPEC.sha256`, `results/SHA256SUMS`, `pins.mjs --check`, M13's pins and the interval audit. No tags added. Before that: `603539a` (Gemini's M13 review lodged), pushed 2026-11-18 on the owner's explicit approval ("Yes, push them") as a fast-forward of 3 commits from `3602576`: `b07f4be` push record, `9f13c3a` M13 closure, `603539a` review text. A fresh GitHub clone with `core.autocrlf=true` passed the full closure check (`review/check_closure_docs.mjs`, 27 checks): frozen hashes, pins, result checksums, verdicts, `verify_m13`, the traces check, the reviewed bundle, `GEMINI_REVIEW.md` `7c8ab0f5…`, links and shortened hashes. 25 annotated tags; none added. Before that: `3602576` (the M13 review package), pushed 2026-11-18 as a fast-forward of 6 commits from `2c5c591` (`728dd71` state, then M13 build, revision 2, freeze, results and review package). Pushed on the owner's words "push if required", so that the reviewer can audit one fixed public commit and the raw result is held off this machine. A fresh GitHub clone with `core.autocrlf=true` was verified: M13 `SPEC.sha256` 4/4, `pins.mjs --check`, `results/SHA256SUMS` 13/13, `verify_m13.mjs` all pass, the traces check all agree, the bundle rebuilds identically (`6402fe13…`). `main.js` content `c92c5c6b…`. A local clone also passed `make_bank.mjs --check`, the descriptive scripts byte for byte and `npm test` 195/195. 25 annotated tags; none added. The previous push (`2c5c591`, CF-06 through M12, on "push also if you think that is right next approach") was verified the same way |
-| Local `main` | GitHub's `52c5f23` plus `8ab5946` (the push record) and the M16 design-stage record commit; neither pushed. No push without the owner's explicit word |
-| Tests | `npm test` (`scripts/test.mjs`, unchanged because M13 pins it) 195/195; `node scripts/test_all.mjs` 207/207, which is the same suite plus the 12 M14 tests (unchanged because M14 pins it); `node scripts/test_discover.mjs` 224/224 (2026-11-19, working tree), which runs every `cognitive/tests/test_*.mjs` by discovery, including the 17 M15 tests; legacy gate `experiments/phase1_0/verify_S2.js` 14/14 (run it from `experiments/phase1_0/`: it reads `../../neurons.json`) |
+| GitHub `main` | `2acaf42` (the M16 design-stage record), pushed 2026-11-22 on the owner's explicit authorization as a fast-forward of `8ab5946` and `2acaf42` from `52c5f23`. A fresh GitHub clone verified the M16 evidence checksums 5/5 and the M13, M14 and M15 frozen records and pins; 25 tags, none added. Before that: `52c5f23` (the M15 closure), pushed 2026-11-21 on the owner's explicit approval ("Yes, push them") as a fast-forward of 5 commits from `fd18489`: `b692ed5` M15 build, `77edfe7` freeze, `7baec46` independent check, `9874d14` results, `52c5f23` closure. A fresh GitHub clone (HTTP/1.1, `core.autocrlf=true`, clean tree) verified M15's `SPEC.sha256` 3/3 and `results/SHA256SUMS` 13/13 (result `df9e2730…`), M13's and M14's `SPEC.sha256`, and the pins of M13, M14 and M15. No tags added (25). Before that: `fd18489` (the M14 erratum), pushed 2026-11-18 on the owner's delegated word ("if you think push is needed for previous commit then do it otherwise proceed") as a fast-forward of 5 commits from `603539a`: `73ce604` push record, `799bca2` M14 build, `01f68da` M14 freeze, `b8fea5b` M14 results, `fd18489` erratum. A fresh GitHub clone (over HTTP/1.1, after the first attempt hit an HTTP/2 network error) verified M14's `SPEC.sha256`, `results/SHA256SUMS`, `pins.mjs --check`, M13's pins and the interval audit. No tags added. Before that: `603539a` (Gemini's M13 review lodged), pushed 2026-11-18 on the owner's explicit approval ("Yes, push them") as a fast-forward of 3 commits from `3602576`: `b07f4be` push record, `9f13c3a` M13 closure, `603539a` review text. A fresh GitHub clone with `core.autocrlf=true` passed the full closure check (`review/check_closure_docs.mjs`, 27 checks): frozen hashes, pins, result checksums, verdicts, `verify_m13`, the traces check, the reviewed bundle, `GEMINI_REVIEW.md` `7c8ab0f5…`, links and shortened hashes. 25 annotated tags; none added. Before that: `3602576` (the M13 review package), pushed 2026-11-18 as a fast-forward of 6 commits from `2c5c591` (`728dd71` state, then M13 build, revision 2, freeze, results and review package). Pushed on the owner's words "push if required", so that the reviewer can audit one fixed public commit and the raw result is held off this machine. A fresh GitHub clone with `core.autocrlf=true` was verified: M13 `SPEC.sha256` 4/4, `pins.mjs --check`, `results/SHA256SUMS` 13/13, `verify_m13.mjs` all pass, the traces check all agree, the bundle rebuilds identically (`6402fe13…`). `main.js` content `c92c5c6b…`. A local clone also passed `make_bank.mjs --check`, the descriptive scripts byte for byte and `npm test` 195/195. 25 annotated tags; none added. The previous push (`2c5c591`, CF-06 through M12, on "push also if you think that is right next approach") was verified the same way |
+| Local `main` | GitHub's `2acaf42` plus the M17 build commit and the M17 freeze commit after it; neither pushed. No push without the owner's explicit word |
+| Tests | `npm test` (`scripts/test.mjs`, unchanged because M13 pins it) 195/195; `node scripts/test_all.mjs` 207/207, which is the same suite plus the 12 M14 tests (unchanged because M14 pins it); `node scripts/test_discover.mjs` 239/239 (2026-11-30), which runs every `cognitive/tests/test_*.mjs` by discovery, including the 17 M15 tests and the 15 M17 tests; legacy gate `experiments/phase1_0/verify_S2.js` 14/14 (run it from `experiments/phase1_0/`: it reads `../../neurons.json`) |
 | Push rule | No push without the owner's explicit word |
 
 ## Done in this programme
@@ -87,10 +87,25 @@ Since then:
      - an appropriate oracle shows the task is solvable;
      - the task exposes a measurable capability gap: an oracle privileged in that capability alone closes a declared
        share of it, with adequate power.
-   - **The numerical thresholds are not set yet.** The next task-design proposal must specify them and declare them
-     before any development label is used. They are never chosen from results, M16's design calculations included.
-   - **Next:** that task-design proposal, on the owner's word. M16's design-stage record is committed locally (the
-     commit that adds this item) and not pushed.
+   - **The numerical thresholds** were declared in M17's proposal before any label was used (T1 0.99, T2 0.25, T3 0.50).
+     None was taken from a result.
+   - **M17, the first admission screen** (`experiments/m17_admission/`): 2×2, scale (24 against 96 nodes) × move success
+     (1 against 0.75), on the signposted family.
+     - **Design:** proposal revision 0. One independent Gemini review (SOUND WITH CORRECTIONS, four material findings,
+       all accepted after checking the code), then revision 1 with `review/CORRECTION_LEDGER.md`.
+     - **Build:** on the owner's word "Approve build". Task A1 (`cognitive/testbed/task_a1.mjs`), the admission baseline
+       agent (`cognitive/admission/agent.mjs`), 15 tests, the library, analysis, driver and pins (46 files).
+     - **The pre-tuning gate passed 12 of 12.** The capability oracle takes exactly the full oracle's moves in 560 of
+       560 test worlds, including 9 change-detector resets, and MBVI3 = ADOPTED where moves never fail.
+     - **The owner's pre-freeze audit** found three material defects:
+       - the test suite could launch the frozen driver;
+       - pruning could leave one baseline;
+       - the result lacked the per-label tuning records.
+
+       All three are fixed (SPEC §10).
+     - **Status:** frozen in the commit after the build. No tuning or admission label has been used.
+     - **Next:** the independent check (written after the freeze, before the run), then the single run, on the owner's
+       word.
 000. **M15 is CLOSED** (2026-11-21, on the owner's acceptance of the reported results and limitations;
    `experiments/m15_uncertainty/RESULTS.md`). Nothing waits on M15. It is not to be rerun, revised, optimized or
    reopened, and the `m15unc|gate|0..164` labels are spent. The closure record is the "M15 CLOSED" paragraph under
