@@ -1,0 +1,22 @@
+PASS  G1 AL24: ORACLE 4 steps every episode  (80 of 80 worlds)
+PASS  G2 AL24: REPLAY_m replays exactly the shortest successful sequence so far  (3826 of 3826 replay episodes)
+PASS  G5 AL24: a real move always changes the key, a failed one never does  (172943 transitions checked, 0 violations)
+PASS  G5 AL24: no change declared, no archive opened (static deterministic worlds)  (changes 0, archives 0)
+PASS  G5 AL24: the move marker was exercised (same-key moves occurred)  (4596 markers)
+PASS  G6 AL24: goal token unique, and the reward is recorded at the arrival key  (3774 of 3774 goal arrivals)
+PASS  G3 AL24: IDENTITY arms built from H0-H3 are identical (key-independent)  (1200 of 1200 comparisons over 5 modifiers)
+PASS  G4 AL24: IDENTITY(plain) = the adopted agent with no goal cue, draw for draw  (80 of 80 worlds)
+PASS  G1 AL96: ORACLE 4 steps every episode  (12 of 12 worlds)
+PASS  G2 AL96: REPLAY_m replays exactly the shortest successful sequence so far  (575 of 575 replay episodes)
+PASS  G5 AL96: a real move always changes the key, a failed one never does  (81904 transitions checked, 0 violations)
+PASS  G5 AL96: no change declared, no archive opened (static deterministic worlds)  (changes 0, archives 0)
+PASS  G5 AL96: the move marker was exercised (same-key moves occurred)  (1768 markers)
+PASS  G6 AL96: goal token unique, and the reward is recorded at the arrival key  (571 of 571 goal arrivals)
+PASS  G3 AL96: IDENTITY arms built from H0-H3 are identical (key-independent)  (180 of 180 comparisons over 5 modifiers)
+PASS  G4 AL96: IDENTITY(plain) = the adopted agent with no goal cue, draw for draw  (12 of 12 worlds)
+gate PASSED: 16 of 16 checks
+
+real	16m21.056s
+user	0m0.062s
+sys	0m0.031s
+exit 0

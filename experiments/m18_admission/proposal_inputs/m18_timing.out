@@ -1,0 +1,3 @@
+M18 planner cost per step by model size (synthetic models; median of 3)
+  S =   96: update 3.1 ms; cold VI 12.5 ms (27 sweeps); warm VI 1.4 ms; typical step (update + warm VI) 4.5 ms
+  S =  500: update 11.9 ms; cold VI 43.0 ms (39 sweeps); warm VI 3.5 ms; typical step (update + warm VI) 15.5 ms

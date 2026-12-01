@@ -1,0 +1,12 @@
+M18 pre-screen v2 (corrected), structure only: perception token = "G" at the goal, else kind:exits
+
+N = 24: goal token unique in 100/100 worlds; edges joining same-token places 0.063 (route edges 0.065)
+  k = 0: R-anchored by route position r0..r4 [0.280 0.270 0.200 0.240 1.000]; R-window [0.280 0.270 0.200 0.240 1.000]; E-arrival 0.274; distinct 0-step windows 13 per world
+  k = 1: R-anchored by route position r0..r4 [1.000 0.840 0.890 0.850 1.000]; R-window [0.280 0.840 0.890 0.850 1.000]; E-arrival 0.811; distinct 1-step windows 56 per world
+  k = 2: R-anchored by route position r0..r4 [1.000 1.000 0.970 0.990 1.000]; R-window [0.280 0.840 0.970 0.990 1.000]; E-arrival 0.883; distinct 2-step windows 172 per world
+  k = 3: R-anchored by route position r0..r4 [1.000 1.000 1.000 0.990 1.000]; R-window [0.280 0.840 0.970 0.990 1.000]; E-arrival 0.893; distinct 3-step windows 507 per world
+N = 96: goal token unique in 100/100 worlds; edges joining same-token places 0.076 (route edges 0.090)
+  k = 0: R-anchored by route position r0..r4 [0.000 0.000 0.000 0.010 1.000]; R-window [0.000 0.000 0.000 0.010 1.000]; E-arrival 0.013; distinct 0-step windows 17 per world
+  k = 1: R-anchored by route position r0..r4 [1.000 0.580 0.590 0.580 1.000]; R-window [0.000 0.580 0.590 0.580 1.000]; E-arrival 0.458; distinct 1-step windows 191 per world
+  k = 2: R-anchored by route position r0..r4 [1.000 1.000 0.940 0.960 1.000]; R-window [0.000 0.580 0.940 0.960 1.000]; E-arrival 0.623; distinct 2-step windows 672 per world
+  k = 3: R-anchored by route position r0..r4 [1.000 1.000 1.000 1.000 1.000]; R-window [0.000 0.580 0.940 1.000 1.000]; E-arrival 0.658; distinct 3-step windows 2052 per world

@@ -1,0 +1,13 @@
+M18 pre-screen, structure only (no agent; no outcome)
+
+A. Aliased places (signature = own kind + kinds behind the exits, in action order; uniform kinds)
+  N = 24: distinct signatures 22.5 per 24 places; signature unique 0.881 (route places 0.916); one step of history always identifies 0.990 (route 0.996), sometimes 0.998
+  N = 96: distinct signatures 79.1 per 96 places; signature unique 0.695 (route places 0.844); one step of history always identifies 0.986 (route 0.990), sometimes 0.998
+
+B. Context-dependent relation (exact signposts under the active relation; the other relation as a wrong hypothesis)
+  N = 24: at route places, the wrong relation's next kind is present 0.819 (a consistent decoy), absent 0.181 (an immediate contradiction)
+  N = 96: at route places, the wrong relation's next kind is present 0.865 (a consistent decoy), absent 0.135 (an immediate contradiction)
+
+C. Partial signposts (each route step signposted with probability 1/2)
+  N = 24: unsigned steps: no signpost-kind exit 0.486, exactly one 0.391 (of which the route exit 0.429), two or more 0.123
+  N = 96: unsigned steps: no signpost-kind exit 0.523, exactly one 0.338 (of which the route exit 0.356), two or more 0.139

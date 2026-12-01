@@ -1,0 +1,109 @@
+{
+ "gate": "M18 pre-tuning gate G1-G6",
+ "sets": {
+  "AL24": {
+   "N": 24,
+   "labels": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "worlds": 16
+  },
+  "AL96": {
+   "N": 96,
+   "labels": [
+    0,
+    1,
+    2
+   ],
+   "worlds": 4
+  }
+ },
+ "checks": [
+  {
+   "name": "G1 AL24: ORACLE 4 steps every episode",
+   "ok": true,
+   "detail": "80 of 80 worlds"
+  },
+  {
+   "name": "G2 AL24: REPLAY_m replays exactly the shortest successful sequence so far",
+   "ok": true,
+   "detail": "3826 of 3826 replay episodes"
+  },
+  {
+   "name": "G5 AL24: a real move always changes the key, a failed one never does",
+   "ok": true,
+   "detail": "172943 transitions checked, 0 violations"
+  },
+  {
+   "name": "G5 AL24: no change declared, no archive opened (static deterministic worlds)",
+   "ok": true,
+   "detail": "changes 0, archives 0"
+  },
+  {
+   "name": "G5 AL24: the move marker was exercised (same-key moves occurred)",
+   "ok": true,
+   "detail": "4596 markers"
+  },
+  {
+   "name": "G6 AL24: goal token unique, and the reward is recorded at the arrival key",
+   "ok": true,
+   "detail": "3774 of 3774 goal arrivals"
+  },
+  {
+   "name": "G3 AL24: IDENTITY arms built from H0-H3 are identical (key-independent)",
+   "ok": true,
+   "detail": "1200 of 1200 comparisons over 5 modifiers"
+  },
+  {
+   "name": "G4 AL24: IDENTITY(plain) = the adopted agent with no goal cue, draw for draw",
+   "ok": true,
+   "detail": "80 of 80 worlds"
+  },
+  {
+   "name": "G1 AL96: ORACLE 4 steps every episode",
+   "ok": true,
+   "detail": "12 of 12 worlds"
+  },
+  {
+   "name": "G2 AL96: REPLAY_m replays exactly the shortest successful sequence so far",
+   "ok": true,
+   "detail": "575 of 575 replay episodes"
+  },
+  {
+   "name": "G5 AL96: a real move always changes the key, a failed one never does",
+   "ok": true,
+   "detail": "81904 transitions checked, 0 violations"
+  },
+  {
+   "name": "G5 AL96: no change declared, no archive opened (static deterministic worlds)",
+   "ok": true,
+   "detail": "changes 0, archives 0"
+  },
+  {
+   "name": "G5 AL96: the move marker was exercised (same-key moves occurred)",
+   "ok": true,
+   "detail": "1768 markers"
+  },
+  {
+   "name": "G6 AL96: goal token unique, and the reward is recorded at the arrival key",
+   "ok": true,
+   "detail": "571 of 571 goal arrivals"
+  },
+  {
+   "name": "G3 AL96: IDENTITY arms built from H0-H3 are identical (key-independent)",
+   "ok": true,
+   "detail": "180 of 180 comparisons over 5 modifiers"
+  },
+  {
+   "name": "G4 AL96: IDENTITY(plain) = the adopted agent with no goal cue, draw for draw",
+   "ok": true,
+   "detail": "12 of 12 worlds"
+  }
+ ],
+ "passed": true,
+ "pinsSha256": "7a8088db8e349fbf06e4e4a8b03fa34d4d48582d25c418026a3827293a02fd0c"
+}

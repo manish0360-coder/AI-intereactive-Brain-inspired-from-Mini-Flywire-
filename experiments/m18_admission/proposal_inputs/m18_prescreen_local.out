@@ -1,0 +1,14 @@
+M18 pre-screen, aliasing under local perception (token = own kind : number of exits), structure only
+
+  N = 24: distinct tokens 12.8 per 24 places
+    history 0: every arrival identifies the place 0.231 (route places 0.244); the route's own last-0-step history identifies its place 0.244 (route positions with 0 earlier steps); distinct 0-step histories 13 per world
+    history 1: every arrival identifies the place 0.788 (route places 0.732); the route's own last-1-step history identifies its place 0.877 (route positions with 1 earlier steps); distinct 1-step histories 55 per world
+    history 2: every arrival identifies the place 0.872 (route places 0.852); the route's own last-2-step history identifies its place 0.987 (route positions with 2 earlier steps); distinct 2-step histories 171 per world
+    history 3: every arrival identifies the place 0.882 (route places 0.864); the route's own last-3-step history identifies its place 0.995 (route positions with 3 earlier steps); distinct 3-step histories 505 per world
+    history 4: every arrival identifies the place 0.883 (route places 0.866); the route's own last-4-step history identifies its place 1.000 (route positions with 4 earlier steps); distinct 4-step histories 1531 per world
+  N = 96: distinct tokens 16.0 per 96 places
+    history 0: every arrival identifies the place 0.002 (route places 0.004); the route's own last-0-step history identifies its place 0.004 (route positions with 0 earlier steps); distinct 0-step histories 16 per world
+    history 1: every arrival identifies the place 0.445 (route places 0.312); the route's own last-1-step history identifies its place 0.605 (route positions with 1 earlier steps); distinct 1-step histories 189 per world
+    history 2: every arrival identifies the place 0.611 (route places 0.522); the route's own last-2-step history identifies its place 0.950 (route positions with 2 earlier steps); distinct 2-step histories 670 per world
+    history 3: every arrival identifies the place 0.649 (route places 0.586); the route's own last-3-step history identifies its place 1.000 (route positions with 3 earlier steps); distinct 3-step histories 2049 per world
+    history 4: every arrival identifies the place 0.653 (route places 0.596); the route's own last-4-step history identifies its place 1.000 (route positions with 4 earlier steps); distinct 4-step histories 6351 per world

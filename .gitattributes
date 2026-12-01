@@ -249,3 +249,8 @@ experiments/m16_integration/** -text
 # cites the pins' hash, and the review package and Gemini's review are cited by hash. The legacy experiments/m17/ record
 # is deliberately NOT covered.
 experiments/m17_admission/** -text
+
+# M18-ADMISSION (aliased-places admission screen): the driver checks SPEC.sha256 and PINS.json over exact bytes, the gate
+# result cites the pins' hash, and the review packages and Gemini's reviews are cited by hash. The legacy
+# experiments/m18/ record is deliberately NOT covered.
+experiments/m18_admission/** -text

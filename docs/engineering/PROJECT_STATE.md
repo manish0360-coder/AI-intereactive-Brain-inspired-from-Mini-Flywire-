@@ -135,6 +135,17 @@ Since then:
          rules.
        - **Process:** M17 is not to be rerun. Its frozen spec, results, code and commits stay unchanged, and its tuning
          and admission labels are spent. Nothing is pushed.
+   - **M18, the second admission screen** (`experiments/m18_admission/`): aliased places under local perception (task
+     A2), cells AL24 and AL96, a new family whose cues are informative but not sufficient.
+     - **Design:** proposal revision 0; Gemini round 1 NOT READY (four material findings, all accepted after checking
+       the code); one bounded correction pass (revision 1, `review/CORRECTION_LEDGER.md`); Gemini round 2 **SOUND**
+       (one minor finding on gate G3, fixed openly in the build).
+     - **Build and freeze** on the owner's word (2026-12-01, "I approve proceeding to the M18 freeze"), after the
+       pre-freeze audit in SPEC §10. Thresholds unchanged from M17 (T1 0.99, T2 0.25, T3 0.50), Bonferroni over two
+       cells (one-sided 0.025), budgets AL24 8 h and AL96 48 h on 6 workers. The gate, the pins and the commits are in
+       SPEC §8 and the freeze commit.
+     - **Not run.** No tuning or admission label has been used. The independent check and the single run each wait for
+       the owner's word. Nothing is pushed.
 000. **M15 is CLOSED** (2026-11-21, on the owner's acceptance of the reported results and limitations;
    `experiments/m15_uncertainty/RESULTS.md`). Nothing waits on M15. It is not to be rerun, revised, optimized or
    reopened, and the `m15unc|gate|0..164` labels are spent. The closure record is the "M15 CLOSED" paragraph under
