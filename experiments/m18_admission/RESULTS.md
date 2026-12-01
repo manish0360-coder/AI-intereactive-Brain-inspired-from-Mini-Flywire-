@@ -1,5 +1,8 @@
 # M18 — Aliased-places admission screen: results
 
+> **Note, 2026-12-01 (at closure).** Two descriptive sentences below overstate the stored data. The corrected wording
+> is in [the note at the end](#note-2026-12-01-at-closure). No figure, bound, verdict or limitation changes.
+
 > **ADMITTED: AL24, AL96 — AL24 ADMITTED; AL96 ADMITTED**
 >
 > The statement as the driver wrote it, verbatim; the independent check reproduces it character for character.
@@ -147,3 +150,20 @@ the admission labels and section 6 the tuning labels. They carry no inferential 
   - `describe_m18.mjs` and `describe_m18.out`: written after the run; descriptive tables only;
   - the rehearsal files (`rehearsal_*`, `mutants*`), committed before the run.
 - `results/SHA256SUMS`: covers the result, the logs and the check outputs.
+
+## Note (2026-12-01, at closure)
+
+This note was added after the record above, on the owner's word "Close with note", when M18 was closed. No sentence
+above was changed; a two-line pointer to this note was inserted under the title. No figure, bound, verdict or
+limitation changes, and no file under `results/` was touched.
+
+Two sentences in "Descriptive: where the gap lies" say more than the stored data supports:
+
+| Written above | Why it overstates | Read instead |
+|---|---|---|
+| "With true place labels, the agent is close to the oracle after its first episode." | It holds at AL24 (4.67 against the oracle's 4.00 raw steps per episode in episodes 2–6). At AL96, IDENTITY's 5.68 is about 1.4× the oracle's 4.00. | "With true place labels, the agent is much closer to the oracle after its first episode than the baselines are: 4.67 (AL24) and 5.68 (AL96) raw steps per episode in episodes 2–6, against the oracle's 4.00." |
+| "With aliased tokens, the baselines keep paying in every later episode." | The result stores each label's first-episode mean and overall raw mean, not each later episode separately, so episodes 2–6 are known only as an average. | "With aliased tokens, the baselines keep paying in episodes 2–6 on average: 12.53 and 16.31 raw steps per episode at AL24, 59.46 and 99.81 at AL96." |
+
+- **Where the first phrasing also appears:** "near the oracle after its first episode" is also in the message of the
+  results commit `877b825`, which is left as it is.
+- **What this commit corrects instead:** `docs/engineering/PROJECT_STATE.md` is corrected in the closure commit.
