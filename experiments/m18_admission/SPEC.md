@@ -1,8 +1,9 @@
 # M18 — Admission screen on aliased places: specification
 
-**Status:** FREEZE CANDIDATE (2026-12-01, on the owner's word "I approve proceeding to the M18 freeze"). The driver
-refuses to run unless this file and PINS.json match SPEC.sha256, this line reads FROZEN, and the pre-tuning gate has
-passed on these pins. Changes after the freeze are dated amendments only.
+**Status:** FROZEN (2026-12-01, on the owner's words "I approve proceeding to the M18 freeze" and, after the pre-freeze
+audit report, "Approve freeze"; build `27539f6`, freeze in the commit after it). The driver refuses to run unless this
+file, PINS.json and pins.mjs match SPEC.sha256 and the pre-tuning gate has passed on these pins. Changes after this
+point are dated amendments only.
 
 **Design:** `PROPOSAL.md` revision 1 (SHA-256 `25148382…`), after two independent adversarial reviews and one bounded
 correction pass:
@@ -305,7 +306,8 @@ Any refusal exits with status 2 and writes nothing.
 
 ## 13. Next steps (each on the owner's word)
 
-1. **This freeze:** the build commit, then the freeze commit (status FROZEN, SPEC.sha256).
+1. **Done:** build `27539f6`, then the freeze commit (status FROZEN; SPEC.sha256 over SPEC.md, PINS.json and
+   pins.mjs).
 2. **The independent check,** written after the freeze and before the run: `results/check/verify_m18.mjs`, which
    recomputes every statistic and verdict from the result.
 3. **The single run.**
