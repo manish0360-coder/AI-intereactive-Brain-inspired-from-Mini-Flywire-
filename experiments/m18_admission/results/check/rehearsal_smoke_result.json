@@ -1,0 +1,1604 @@
+{
+ "m18": true,
+ "domain": "smoke",
+ "startedAt": "2026-12-01T09:51:13.551Z",
+ "parameters": {
+  "M18": {
+   "tuneLabels": 40,
+   "pruneAfter": 10,
+   "pruneFactor": 3,
+   "carried": 2,
+   "admitLabels": 160,
+   "thresholds": {
+    "T1": 0.99,
+    "T2": 0.25,
+    "T3": 0.5
+   },
+   "bootstrap": 10000,
+   "alphaOneSided": 0.025,
+   "workers": 6,
+   "budgetsHours": {
+    "AL24": 8,
+    "AL96": 48
+   }
+  },
+  "P": {
+   "tune": 3,
+   "pruneAfter": 2,
+   "admit": 4,
+   "budgetsHours": {
+    "AL24": 0.25,
+    "AL96": 0.5
+   }
+  },
+  "cells": [
+   "AL24"
+  ]
+ },
+ "cells": [
+  {
+   "cell": "AL24",
+   "status": "COMPLETED",
+   "startedAt": "2026-12-01T09:51:13.554Z",
+   "pruned": [
+    "H3+REPLAY1"
+   ],
+   "tuning": {
+    "H0": 34.21875,
+    "H0+STOP": 64.49305555555556,
+    "H0+REPLAY1": 46.04861111111111,
+    "H0+REPLAY2": 30.309027777777775,
+    "H0+REPLAY3": 27.138888888888886,
+    "H1": 25.986111111111114,
+    "H1+STOP": 20.086805555555557,
+    "H1+REPLAY1": 48.15625,
+    "H1+REPLAY2": 29.32638888888889,
+    "H1+REPLAY3": 26.364583333333332,
+    "H2": 43.87847222222222,
+    "H2+STOP": 25.486111111111114,
+    "H2+REPLAY1": 63.739583333333336,
+    "H2+REPLAY2": 38.94097222222222,
+    "H2+REPLAY3": 37.072916666666664,
+    "H3": 60.03125,
+    "H3+STOP": 37.15277777777778,
+    "H3+REPLAY2": 46.26736111111111,
+    "H3+REPLAY3": 45.107638888888886
+   },
+   "tuningPhase1": {
+    "H0": 36.125,
+    "H0+STOP": 61.78125,
+    "H0+REPLAY1": 49.22395833333333,
+    "H0+REPLAY2": 31.84375,
+    "H0+REPLAY3": 27.588541666666664,
+    "H1": 25.505208333333336,
+    "H1+STOP": 23.489583333333336,
+    "H1+REPLAY1": 52.703125,
+    "H1+REPLAY2": 27.083333333333336,
+    "H1+REPLAY3": 26.40625,
+    "H2": 43.09375,
+    "H2+STOP": 26.598958333333336,
+    "H2+REPLAY1": 65.234375,
+    "H2+REPLAY2": 44.34375,
+    "H2+REPLAY3": 37.24479166666667,
+    "H3": 62.890625,
+    "H3+STOP": 41.26041666666667,
+    "H3+REPLAY1": 80.5,
+    "H3+REPLAY2": 50.760416666666664,
+    "H3+REPLAY3": 47.901041666666664
+   },
+   "tuningRows": [
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H0",
+     "excluded": null,
+     "metric": 26.25,
+     "rawMean": 26.25,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 128,
+      "keysSeen": 206,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 42.5625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H0",
+     "excluded": null,
+     "metric": 46,
+     "rawMean": 46,
+     "episodes": 96,
+     "cappedEval": 2,
+     "successEval": 0.9791666666666666,
+     "diag": {
+      "markers": 201,
+      "keysSeen": 217,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 59.375
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H0+STOP",
+     "excluded": null,
+     "metric": 42.208333333333336,
+     "rawMean": 42.208333333333336,
+     "episodes": 96,
+     "cappedEval": 4,
+     "successEval": 0.9583333333333334,
+     "diag": {
+      "markers": 240,
+      "keysSeen": 170,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 42.5625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H0+STOP",
+     "excluded": null,
+     "metric": 81.35416666666667,
+     "rawMean": 81.35416666666667,
+     "episodes": 96,
+     "cappedEval": 22,
+     "successEval": 0.7708333333333334,
+     "diag": {
+      "markers": 236,
+      "keysSeen": 189,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 59.375
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H0+REPLAY1",
+     "excluded": null,
+     "metric": 42.5625,
+     "rawMean": 42.5625,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 258,
+      "keysSeen": 166,
+      "replayed": 80,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 42.5625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H0+REPLAY1",
+     "excluded": null,
+     "metric": 55.885416666666664,
+     "rawMean": 55.885416666666664,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 419,
+      "keysSeen": 179,
+      "replayed": 79,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 59.375
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H0+REPLAY2",
+     "excluded": null,
+     "metric": 20.5,
+     "rawMean": 20.5,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 147,
+      "keysSeen": 193,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 42.5625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H0+REPLAY2",
+     "excluded": null,
+     "metric": 43.1875,
+     "rawMean": 43.1875,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 295,
+      "keysSeen": 211,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 59.375
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H0+REPLAY3",
+     "excluded": null,
+     "metric": 20.135416666666668,
+     "rawMean": 20.135416666666668,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 131,
+      "keysSeen": 202,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 42.5625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H0+REPLAY3",
+     "excluded": null,
+     "metric": 35.041666666666664,
+     "rawMean": 35.041666666666664,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 183,
+      "keysSeen": 212,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 59.375
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H1",
+     "excluded": null,
+     "metric": 23.447916666666668,
+     "rawMean": 23.447916666666668,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 16,
+      "keysSeen": 709,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 38.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H1",
+     "excluded": null,
+     "metric": 27.5625,
+     "rawMean": 27.5625,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 28,
+      "keysSeen": 783,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H1+STOP",
+     "excluded": null,
+     "metric": 12.708333333333334,
+     "rawMean": 12.708333333333334,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 2,
+      "keysSeen": 397,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 38.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H1+STOP",
+     "excluded": null,
+     "metric": 34.270833333333336,
+     "rawMean": 34.270833333333336,
+     "episodes": 96,
+     "cappedEval": 6,
+     "successEval": 0.9375,
+     "diag": {
+      "markers": 20,
+      "keysSeen": 580,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H1+REPLAY1",
+     "excluded": null,
+     "metric": 38.9375,
+     "rawMean": 38.9375,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 12,
+      "keysSeen": 397,
+      "replayed": 80,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 38.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H1+REPLAY1",
+     "excluded": null,
+     "metric": 66.46875,
+     "rawMean": 66.46875,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 58,
+      "keysSeen": 573,
+      "replayed": 79,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H1+REPLAY2",
+     "excluded": null,
+     "metric": 24.34375,
+     "rawMean": 24.34375,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 13,
+      "keysSeen": 546,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 38.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H1+REPLAY2",
+     "excluded": null,
+     "metric": 29.822916666666668,
+     "rawMean": 29.822916666666668,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 52,
+      "keysSeen": 678,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H1+REPLAY3",
+     "excluded": null,
+     "metric": 24.875,
+     "rawMean": 24.875,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 17,
+      "keysSeen": 654,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 38.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H1+REPLAY3",
+     "excluded": null,
+     "metric": 27.9375,
+     "rawMean": 27.9375,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 43,
+      "keysSeen": 730,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H2",
+     "excluded": null,
+     "metric": 38.895833333333336,
+     "rawMean": 38.895833333333336,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 9,
+      "keysSeen": 1823,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.125
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H2",
+     "excluded": null,
+     "metric": 47.291666666666664,
+     "rawMean": 47.291666666666664,
+     "episodes": 96,
+     "cappedEval": 4,
+     "successEval": 0.9583333333333334,
+     "diag": {
+      "markers": 14,
+      "keysSeen": 2086,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H2+STOP",
+     "excluded": null,
+     "metric": 28.34375,
+     "rawMean": 28.34375,
+     "episodes": 96,
+     "cappedEval": 3,
+     "successEval": 0.96875,
+     "diag": {
+      "markers": 6,
+      "keysSeen": 769,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.125
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H2+STOP",
+     "excluded": null,
+     "metric": 24.854166666666668,
+     "rawMean": 24.854166666666668,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 6,
+      "keysSeen": 895,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H2+REPLAY1",
+     "excluded": null,
+     "metric": 60.125,
+     "rawMean": 60.125,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 6,
+      "keysSeen": 764,
+      "replayed": 80,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.125
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H2+REPLAY1",
+     "excluded": null,
+     "metric": 70.34375,
+     "rawMean": 70.34375,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 30,
+      "keysSeen": 889,
+      "replayed": 79,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H2+REPLAY2",
+     "excluded": null,
+     "metric": 41.09375,
+     "rawMean": 41.09375,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 16,
+      "keysSeen": 1152,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.125
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H2+REPLAY2",
+     "excluded": null,
+     "metric": 47.59375,
+     "rawMean": 47.59375,
+     "episodes": 96,
+     "cappedEval": 3,
+     "successEval": 0.96875,
+     "diag": {
+      "markers": 10,
+      "keysSeen": 1377,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H2+REPLAY3",
+     "excluded": null,
+     "metric": 34.020833333333336,
+     "rawMean": 34.020833333333336,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 8,
+      "keysSeen": 1364,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.125
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H2+REPLAY3",
+     "excluded": null,
+     "metric": 40.46875,
+     "rawMean": 40.46875,
+     "episodes": 96,
+     "cappedEval": 3,
+     "successEval": 0.96875,
+     "diag": {
+      "markers": 18,
+      "keysSeen": 1609,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 76.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H3",
+     "excluded": null,
+     "metric": 57.395833333333336,
+     "rawMean": 57.395833333333336,
+     "episodes": 96,
+     "cappedEval": 3,
+     "successEval": 0.96875,
+     "diag": {
+      "markers": 4,
+      "keysSeen": 3780,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 78.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H3",
+     "excluded": null,
+     "metric": 68.38541666666667,
+     "rawMean": 68.38541666666667,
+     "episodes": 96,
+     "cappedEval": 5,
+     "successEval": 0.9479166666666666,
+     "diag": {
+      "markers": 10,
+      "keysSeen": 4184,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 82.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H3+STOP",
+     "excluded": null,
+     "metric": 43.239583333333336,
+     "rawMean": 43.239583333333336,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 1,
+      "keysSeen": 1155,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 78.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H3+STOP",
+     "excluded": null,
+     "metric": 39.28125,
+     "rawMean": 39.28125,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 2,
+      "keysSeen": 1158,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 82.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H3+REPLAY1",
+     "excluded": null,
+     "metric": 78.0625,
+     "rawMean": 78.0625,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 6,
+      "keysSeen": 1150,
+      "replayed": 80,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 78.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H3+REPLAY1",
+     "excluded": null,
+     "metric": 82.9375,
+     "rawMean": 82.9375,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 6,
+      "keysSeen": 1158,
+      "replayed": 80,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 82.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H3+REPLAY2",
+     "excluded": null,
+     "metric": 42.010416666666664,
+     "rawMean": 42.010416666666664,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 1,
+      "keysSeen": 1682,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 78.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H3+REPLAY2",
+     "excluded": null,
+     "metric": 59.510416666666664,
+     "rawMean": 59.510416666666664,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 5,
+      "keysSeen": 1957,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 82.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|0",
+     "config": "H3+REPLAY3",
+     "excluded": null,
+     "metric": 46.197916666666664,
+     "rawMean": 46.197916666666664,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 1,
+      "keysSeen": 2440,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 78.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|1",
+     "config": "H3+REPLAY3",
+     "excluded": null,
+     "metric": 49.604166666666664,
+     "rawMean": 49.604166666666664,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 8,
+      "keysSeen": 2569,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 82.9375
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H0",
+     "excluded": null,
+     "metric": 30.40625,
+     "rawMean": 30.40625,
+     "episodes": 96,
+     "cappedEval": 2,
+     "successEval": 0.9791666666666666,
+     "diag": {
+      "markers": 263,
+      "keysSeen": 219,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 47.25
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H0+STOP",
+     "excluded": null,
+     "metric": 69.91666666666667,
+     "rawMean": 69.91666666666667,
+     "episodes": 96,
+     "cappedEval": 27,
+     "successEval": 0.71875,
+     "diag": {
+      "markers": 1057,
+      "keysSeen": 198,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 47.25
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H0+REPLAY1",
+     "excluded": null,
+     "metric": 39.697916666666664,
+     "rawMean": 39.697916666666664,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 391,
+      "keysSeen": 188,
+      "replayed": 79,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 47.25
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H0+REPLAY2",
+     "excluded": null,
+     "metric": 27.239583333333332,
+     "rawMean": 27.239583333333332,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 289,
+      "keysSeen": 212,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 47.25
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H0+REPLAY3",
+     "excluded": null,
+     "metric": 26.239583333333332,
+     "rawMean": 26.239583333333332,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 239,
+      "keysSeen": 217,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 47.25
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H1",
+     "excluded": null,
+     "metric": 26.947916666666668,
+     "rawMean": 26.947916666666668,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 34,
+      "keysSeen": 799,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 39.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H1+STOP",
+     "excluded": null,
+     "metric": 13.28125,
+     "rawMean": 13.28125,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 14,
+      "keysSeen": 380,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 39.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H1+REPLAY1",
+     "excluded": null,
+     "metric": 39.0625,
+     "rawMean": 39.0625,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 84,
+      "keysSeen": 380,
+      "replayed": 80,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 39.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H1+REPLAY2",
+     "excluded": null,
+     "metric": 33.8125,
+     "rawMean": 33.8125,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 53,
+      "keysSeen": 639,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 39.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H1+REPLAY3",
+     "excluded": null,
+     "metric": 26.28125,
+     "rawMean": 26.28125,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 30,
+      "keysSeen": 682,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 39.0625
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H2",
+     "excluded": null,
+     "metric": 45.447916666666664,
+     "rawMean": 45.447916666666664,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 22,
+      "keysSeen": 2036,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H2+STOP",
+     "excluded": null,
+     "metric": 23.260416666666668,
+     "rawMean": 23.260416666666668,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 5,
+      "keysSeen": 748,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H2+REPLAY1",
+     "excluded": null,
+     "metric": 60.75,
+     "rawMean": 60.75,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 24,
+      "keysSeen": 748,
+      "replayed": 80,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H2+REPLAY2",
+     "excluded": null,
+     "metric": 28.135416666666668,
+     "rawMean": 28.135416666666668,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 39,
+      "keysSeen": 970,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H2+REPLAY3",
+     "excluded": null,
+     "metric": 36.729166666666664,
+     "rawMean": 36.729166666666664,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 34,
+      "keysSeen": 1576,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 60.75
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H3",
+     "excluded": null,
+     "metric": 54.3125,
+     "rawMean": 54.3125,
+     "episodes": 96,
+     "cappedEval": 7,
+     "successEval": 0.9270833333333334,
+     "diag": {
+      "markers": 9,
+      "keysSeen": 3524,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 48.875
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H3+STOP",
+     "excluded": null,
+     "metric": 28.9375,
+     "rawMean": 28.9375,
+     "episodes": 96,
+     "cappedEval": 0,
+     "successEval": 1,
+     "diag": {
+      "markers": 3,
+      "keysSeen": 716,
+      "replayed": 0,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 48.875
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H3+REPLAY2",
+     "excluded": null,
+     "metric": 37.28125,
+     "rawMean": 37.28125,
+     "episodes": 96,
+     "cappedEval": 1,
+     "successEval": 0.9895833333333334,
+     "diag": {
+      "markers": 18,
+      "keysSeen": 1314,
+      "replayed": 64,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 48.875
+     }
+    },
+    {
+     "label": "m18adm|smoke|2",
+     "config": "H3+REPLAY3",
+     "excluded": null,
+     "metric": 39.520833333333336,
+     "rawMean": 39.520833333333336,
+     "episodes": 96,
+     "cappedEval": 3,
+     "successEval": 0.96875,
+     "diag": {
+      "markers": 13,
+      "keysSeen": 2117,
+      "replayed": 48,
+      "changesDown": 0,
+      "archives": 0,
+      "firstEpisodeMean": 48.875
+     }
+    }
+   ],
+   "carried": [
+    "H1+STOP",
+    "H2+STOP"
+   ],
+   "admissionRows": {
+    "H1+STOP": [
+     {
+      "label": "m18adm|smoke|1000",
+      "config": "H1+STOP",
+      "excluded": null,
+      "metric": 19.364583333333332,
+      "rawMean": 19.364583333333332,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 8,
+       "keysSeen": 443,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 48.1875
+      }
+     },
+     {
+      "label": "m18adm|smoke|1001",
+      "config": "H1+STOP",
+      "excluded": null,
+      "metric": 31.958333333333332,
+      "rawMean": 31.958333333333332,
+      "episodes": 96,
+      "cappedEval": 4,
+      "successEval": 0.9583333333333334,
+      "diag": {
+       "markers": 4,
+       "keysSeen": 487,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 54.0625
+      }
+     },
+     {
+      "label": "m18adm|smoke|1002",
+      "config": "H1+STOP",
+      "excluded": null,
+      "metric": 20.71875,
+      "rawMean": 20.71875,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 11,
+       "keysSeen": 526,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 63.1875
+      }
+     },
+     {
+      "label": "m18adm|smoke|1003",
+      "config": "H1+STOP",
+      "excluded": null,
+      "metric": 23.760416666666668,
+      "rawMean": 23.760416666666668,
+      "episodes": 96,
+      "cappedEval": 1,
+      "successEval": 0.9895833333333334,
+      "diag": {
+       "markers": 75,
+       "keysSeen": 441,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 50.4375
+      }
+     }
+    ],
+    "H2+STOP": [
+     {
+      "label": "m18adm|smoke|1000",
+      "config": "H2+STOP",
+      "excluded": null,
+      "metric": 30.770833333333332,
+      "rawMean": 30.770833333333332,
+      "episodes": 96,
+      "cappedEval": 1,
+      "successEval": 0.9895833333333334,
+      "diag": {
+       "markers": 7,
+       "keysSeen": 857,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 69.4375
+      }
+     },
+     {
+      "label": "m18adm|smoke|1001",
+      "config": "H2+STOP",
+      "excluded": null,
+      "metric": 29.84375,
+      "rawMean": 29.84375,
+      "episodes": 96,
+      "cappedEval": 5,
+      "successEval": 0.9479166666666666,
+      "diag": {
+       "markers": 4,
+       "keysSeen": 693,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 50.0625
+      }
+     },
+     {
+      "label": "m18adm|smoke|1002",
+      "config": "H2+STOP",
+      "excluded": null,
+      "metric": 23.791666666666668,
+      "rawMean": 23.791666666666668,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 780,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 61.1875
+      }
+     },
+     {
+      "label": "m18adm|smoke|1003",
+      "config": "H2+STOP",
+      "excluded": null,
+      "metric": 23.802083333333332,
+      "rawMean": 23.802083333333332,
+      "episodes": 96,
+      "cappedEval": 2,
+      "successEval": 0.9791666666666666,
+      "diag": {
+       "markers": 3,
+       "keysSeen": 820,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 67.6875
+      }
+     }
+    ],
+    "IDENTITY(H1+STOP)": [
+     {
+      "label": "m18adm|smoke|1000",
+      "config": "IDENTITY(H1+STOP)",
+      "excluded": null,
+      "metric": 9.5,
+      "rawMean": 9.5,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 257,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 34.8125
+      }
+     },
+     {
+      "label": "m18adm|smoke|1001",
+      "config": "IDENTITY(H1+STOP)",
+      "excluded": null,
+      "metric": 9.135416666666666,
+      "rawMean": 9.135416666666666,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 227,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 32.3125
+      }
+     },
+     {
+      "label": "m18adm|smoke|1002",
+      "config": "IDENTITY(H1+STOP)",
+      "excluded": null,
+      "metric": 11.34375,
+      "rawMean": 11.34375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 288,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 41.5
+      }
+     },
+     {
+      "label": "m18adm|smoke|1003",
+      "config": "IDENTITY(H1+STOP)",
+      "excluded": null,
+      "metric": 10.125,
+      "rawMean": 10.125,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 263,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 38.5625
+      }
+     }
+    ],
+    "IDENTITY(H2+STOP)": [
+     {
+      "label": "m18adm|smoke|1000",
+      "config": "IDENTITY(H2+STOP)",
+      "excluded": null,
+      "metric": 9.5,
+      "rawMean": 9.5,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 257,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 34.8125
+      }
+     },
+     {
+      "label": "m18adm|smoke|1001",
+      "config": "IDENTITY(H2+STOP)",
+      "excluded": null,
+      "metric": 9.135416666666666,
+      "rawMean": 9.135416666666666,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 227,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 32.3125
+      }
+     },
+     {
+      "label": "m18adm|smoke|1002",
+      "config": "IDENTITY(H2+STOP)",
+      "excluded": null,
+      "metric": 11.34375,
+      "rawMean": 11.34375,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 288,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 41.5
+      }
+     },
+     {
+      "label": "m18adm|smoke|1003",
+      "config": "IDENTITY(H2+STOP)",
+      "excluded": null,
+      "metric": 10.125,
+      "rawMean": 10.125,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 263,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 38.5625
+      }
+     }
+    ],
+    "ORACLE": [
+     {
+      "label": "m18adm|smoke|1000",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 0,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 4
+      }
+     },
+     {
+      "label": "m18adm|smoke|1001",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 0,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 4
+      }
+     },
+     {
+      "label": "m18adm|smoke|1002",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 0,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 4
+      }
+     },
+     {
+      "label": "m18adm|smoke|1003",
+      "config": "ORACLE",
+      "excluded": null,
+      "metric": 4,
+      "rawMean": 4,
+      "episodes": 96,
+      "cappedEval": 0,
+      "successEval": 1,
+      "diag": {
+       "markers": 0,
+       "keysSeen": 0,
+       "replayed": 0,
+       "changesDown": 0,
+       "archives": 0,
+       "firstEpisodeMean": 4
+      }
+     }
+    ]
+   },
+   "admission": {
+    "cell": "AL24",
+    "oracleSuccess": 1,
+    "T1": true,
+    "carried": [
+     {
+      "name": "H1+STOP",
+      "n": 4,
+      "means": {
+       "B": 23.950520833333332,
+       "O": 4,
+       "K": 10.026041666666666
+      },
+      "R": {
+       "estimate": 4.987630208333333,
+       "percentile": 4.010416666666666,
+       "bca": 4.010416666666666,
+       "lower": 4.010416666666666,
+       "B": 10000,
+       "degenerate": false,
+       "z0": -0.0511575220846623,
+       "acc": 0.06830415404413873
+      },
+      "S": {
+       "estimate": 0.6979506591828744,
+       "percentile": 0.5972884386174017,
+       "bca": 0.5972884386174017,
+       "lower": 0.5972884386174017,
+       "B": 10000,
+       "degenerate": false,
+       "z0": -0.06371143434324622,
+       "acc": 0.06515017378927657
+      },
+      "T2": true,
+      "T3": true
+     },
+     {
+      "name": "H2+STOP",
+      "n": 4,
+      "means": {
+       "B": 27.052083333333332,
+       "O": 4,
+       "K": 10.026041666666666
+      },
+      "R": {
+       "estimate": 5.763020833333333,
+       "percentile": 4.94921875,
+       "bca": 4.948567708333334,
+       "lower": 4.948567708333334,
+       "B": 10000,
+       "degenerate": false,
+       "z0": -0.10975964029616403,
+       "acc": 0.0024963340667192514
+      },
+      "S": {
+       "estimate": 0.7385901491188431,
+       "percentile": 0.65982636148382,
+       "bca": 0.6443888961978688,
+       "lower": 0.6443888961978688,
+       "B": 10000,
+       "degenerate": false,
+       "z0": -0.11758057133216511,
+       "acc": -0.015598751883551195
+      },
+      "T2": true,
+      "T3": true
+     }
+    ],
+    "verdict": "ADMITTED"
+   },
+   "minutes": 2.1871666666666667
+  }
+ ],
+ "statement": "ADMITTED: AL24 — AL24 ADMITTED",
+ "finishedAt": "2026-12-01T09:53:24.811Z"
+}

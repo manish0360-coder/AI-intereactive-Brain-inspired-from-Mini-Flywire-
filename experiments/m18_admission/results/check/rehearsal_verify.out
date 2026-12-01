@@ -1,0 +1,12 @@
+M18 independent check (REHEARSAL on a smoke result): 69/69 checks pass
+result rehearsal_smoke_result.json SHA-256 cfb10c0db0915c5c316560c78a2662b45d6cff4c1449e74df50387de2e368a59
+  AL24: ADMITTED; n 4; carried H1+STOP & H2+STOP; lower bounds R 4.0104 / 4.9486, S 0.5973 / 0.6444
+  note: P AL24: ORACLE took 4 steps per episode in 4 of 4 admission labels
+  note: P AL24: no change declared and no archive opened in 16 of 16 agent admission rows
+  note: excluded admission labels: 0
+  statement: ADMITTED: AL24 — AL24 ADMITTED
+
+real	0m43.812s
+user	0m0.030s
+sys	0m0.015s
+exit 0

@@ -1,0 +1,61 @@
+{
+ "m18": true,
+ "domain": "smoke",
+ "startedAt": "2026-12-01T09:53:25.187Z",
+ "parameters": {
+  "M18": {
+   "tuneLabels": 40,
+   "pruneAfter": 10,
+   "pruneFactor": 3,
+   "carried": 2,
+   "admitLabels": 160,
+   "thresholds": {
+    "T1": 0.99,
+    "T2": 0.25,
+    "T3": 0.5
+   },
+   "bootstrap": 10000,
+   "alphaOneSided": 0.025,
+   "workers": 6,
+   "budgetsHours": {
+    "AL24": 8,
+    "AL96": 48
+   }
+  },
+  "P": {
+   "tune": 3,
+   "pruneAfter": 2,
+   "admit": 4,
+   "budgetsHours": {
+    "AL24": 0.0005,
+    "AL96": 0.0005
+   }
+  },
+  "cells": [
+   "AL24",
+   "AL96"
+  ]
+ },
+ "cells": [
+  {
+   "cell": "AL24",
+   "status": "NOT RUN",
+   "startedAt": "2026-12-01T09:53:25.190Z",
+   "incomplete": {
+    "stage": "tuning-1",
+    "runs": 9
+   }
+  },
+  {
+   "cell": "AL96",
+   "status": "NOT RUN",
+   "startedAt": "2026-12-01T09:53:32.141Z",
+   "incomplete": {
+    "stage": "tuning-1",
+    "runs": 6
+   }
+  }
+ ],
+ "statement": "NO COMPLETED CELL ADMITTED — AL24 NOT RUN (incomplete; not analysed); AL96 NOT RUN (incomplete; not analysed)",
+ "finishedAt": "2026-12-01T09:54:27.704Z"
+}

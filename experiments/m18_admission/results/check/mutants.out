@@ -1,0 +1,45 @@
+ok   valid    V-notrun: check passes
+         AL24: ADMITTED; n 4; carried H1+STOP & H2+STOP; lower bounds R 4.0104 / 4.9486, S 0.5973 / 0.6444
+         AL96: NOT RUN
+ok   valid    V-bca: check passes
+         AL24: ADMITTED; n 4; carried H1+STOP & H2+STOP; lower bounds R 4.2604 / 5.4173, S 0.6232 / 0.6752
+ok   valid    V-notadmitted: check passes
+         AL24: NOT ADMITTED; n 4; carried H1+STOP & H2+STOP; lower bounds R 0.0000 / 0.0000, S 0.0000 / 0.0000
+ok   mutant   carried swapped: caught (C3 AL24 carried: H1+STOP & H2+STOP vs H1+STOP & H0)
+ok   mutant   tuning row metric: caught (C3 AL24 tuning rows well-formed)
+ok   mutant   tuning row duplicated: caught (C3 AL24 phase-1 coverage)
+ok   mutant   tuning row of a pruned configuration in phase 2: caught (C3 AL24 phase-2 coverage)
+ok   mutant   pruned list altered: caught (C3 AL24 pruning: 2 pruned, expected 1)
+ok   mutant   phase-1 mean altered: caught (C3 AL24 phase-1 means)
+ok   mutant   tuning mean altered: caught (C3 AL24 tuning means)
+ok   mutant   configuration renamed (a PATH key): caught (C3 AL24 configuration set: 20 of 20)
+ok   mutant   oracle metric: caught (C4 AL24 ORACLE rows well-formed)
+ok   mutant   admission row dropped: caught (C4 AL24 H1+STOP labels: 3 rows)
+ok   mutant   admission labels reordered: caught (C4 AL24 H1+STOP labels: 4 rows)
+ok   mutant   episodes altered: caught (C4 AL24 H1+STOP rows well-formed)
+ok   mutant   metric below the route length (recomputed): caught (C4 AL24 IDENTITY(H1+STOP) rows well-formed)
+ok   mutant   metric above the ceiling (recomputed): caught (C4 AL24 H1+STOP rows well-formed)
+ok   mutant   IDENTITY arm renamed: caught (C4 AL24 arms: H1+STOP,H2+STOP,IDENTITY(H2+STOP),ORACLE,KNOW)
+ok   mutant   oracle success lowered: caught (C5 AL24 oracle success and T1: 0.9)
+ok   mutant   R lower bound altered: caught (C5 AL24 H1+STOP R lower bound used: 0.1)
+ok   mutant   S percentile altered: caught (C5 AL24 H1+STOP S percentile bound: 0.5972884386174017 vs 0.6072884386174017)
+ok   mutant   R computed on the wrong stream tag: caught (C5 AL24 H1+STOP R z0 and acceleration)
+ok   mutant   R computed at M17 level 0.0125: caught (C5 AL24 H1+STOP R percentile bound: 4.010416666666666 vs 3.92578125)
+ok   mutant   verdict flipped: caught (C5 AL24 verdict: ADMITTED vs NOT ADMITTED)
+ok   mutant   statement altered: caught (C6 statement: )
+ok   mutant   threshold T3 changed: caught (C1 thresholds: {"T1":0.99,"T2":0.25,"T3":0.4})
+ok   mutant   level changed to 0.0125: caught (C1 bootstrap and level: 10000, 0.0125)
+ok   mutant   bootstrap size changed: caught (C1 bootstrap and level: 1000, 0.025)
+ok   mutant   AL96 budget changed: caught (C1 budgets)
+ok   mutant   sizes changed: caught (C1 sizes used)
+ok   mutant   domain changed: caught (C1 domain: m18)
+ok   mutant   cell order reversed: caught (C1 cell order: AL96,AL24)
+ok   mutant   NOT RUN with statistics: caught (C2 AL24 NOT RUN carries no statistic: cell,status,startedAt,pruned,tuning,tuningPhase1,tuningR)
+ok   mutant   BCa variant tampered: caught (C5 AL24 H1+STOP R BCa bound: 4.322135416666667 vs 4.372135416666667)
+ok   mutant   NOT ADMITTED variant verdict flipped: caught (C5 AL24 verdict: NOT ADMITTED vs ADMITTED)
+35/35: 3 valid variants pass, 32 mutants caught
+
+real	0m13.995s
+user	0m0.046s
+sys	0m0.015s
+exit 0

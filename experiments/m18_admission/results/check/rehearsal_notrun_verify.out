@@ -1,0 +1,7 @@
+M18 independent check (REHEARSAL on a smoke result): 19/19 checks pass
+result rehearsal_notrun_result.json SHA-256 d2d7cf41f0c8422247ffe8cf0dd7e6af14b059999194846c295cf41950a3def4
+  AL24: NOT RUN
+  AL96: NOT RUN
+  note: excluded admission labels: 0
+  statement: NO COMPLETED CELL ADMITTED — AL24 NOT RUN (incomplete; not analysed); AL96 NOT RUN (incomplete; not analysed)
+exit 0
