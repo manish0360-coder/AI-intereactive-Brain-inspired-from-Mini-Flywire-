@@ -1,0 +1,11 @@
+M18 independent check: 123/123 checks pass
+result m18_result.json SHA-256 a8617e6db6799ed32eeab9636c5cff8a658a50ada466bf85346cfe61b507118a
+  AL24: ADMITTED; n 160; carried H1+STOP & H2+STOP; lower bounds R 3.4988 / 4.7485, S 0.5878 / 0.6954
+  AL96: ADMITTED; n 160; carried H2+STOP & H1+STOP; lower bounds R 12.4333 / 12.2926, S 0.6739 / 0.6718
+  note: P AL24: ORACLE took 4 steps per episode in 160 of 160 admission labels
+  note: P AL24: no change declared and no archive opened in 640 of 640 agent admission rows
+  note: P AL96: ORACLE took 4 steps per episode in 160 of 160 admission labels
+  note: P AL96: no change declared and no archive opened in 640 of 640 agent admission rows
+  note: excluded admission labels: 0
+  statement: ADMITTED: AL24, AL96 — AL24 ADMITTED; AL96 ADMITTED
+exit 0

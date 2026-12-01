@@ -1,0 +1,89 @@
+1. run: 2026-12-01T12:08:36.372Z -> 2026-12-01T15:00:35.172Z; statement: ADMITTED: AL24, AL96 — AL24 ADMITTED; AL96 ADMITTED
+  AL24: COMPLETED, 21.4 min; 20 configurations, 1 pruned (H0+STOP), carried H1+STOP & H2+STOP
+  AL96: COMPLETED, 150.5 min; 20 configurations, 0 pruned (none), carried H2+STOP & H1+STOP
+
+2. admission (160 labels): metric = mean over 96 episodes of min(steps, 200); bounds as stored
+  AL24: oracle mean 4.0000, oracle success 1.000000, T1 pass; verdict ADMITTED
+    H1+STOP    B 18.7412  K 9.7682  R 3.6853 (lower 3.4988; percentile 3.4988, BCa 3.5066)  S 0.6087 (lower 0.5878; percentile 0.5878, BCa 0.5889)  T2 pass  T3 pass
+    H2+STOP    B 23.5452  K 9.7682  R 4.8863 (lower 4.7485; percentile 4.7485, BCa 4.7551)  S 0.7049 (lower 0.6954; percentile 0.6954, BCa 0.6958)  T2 pass  T3 pass
+  AL96: oracle mean 4.0000, oracle success 1.000000, T1 pass; verdict ADMITTED
+    H2+STOP    B 55.2257  K 20.0120  R 12.8064 (lower 12.4333; percentile 12.4333, BCa 12.4429)  S 0.6874 (lower 0.6739; percentile 0.6739, BCa 0.6740)  T2 pass  T3 pass
+    H1+STOP    B 55.0984  K 20.0120  R 12.7746 (lower 12.2926; percentile 12.2944, BCa 12.2926)  S 0.6866 (lower 0.6718; percentile 0.6720, BCa 0.6718)  T2 pass  T3 pass
+
+3. per arm on the admission labels: capped episodes, goal rate, per-label metric quantiles, raw steps in the first episode and in episodes 2-6
+   (first = mean over labels of the stored first-episode mean; later = (6 x raw mean - first) / 5, raw steps, uncapped at the metric ceiling)
+  AL24:
+    H1+STOP            capped   130 of 15360; goal rate 0.9915; metric median 17.55, 90th pct 25.77, max 38.26; raw mean 18.741; first episode 49.80; episodes 2-6 12.529
+    H2+STOP            capped   130 of 15360; goal rate 0.9915; metric median 23.25, 90th pct 28.43, max 32.82; raw mean 23.545; first episode 59.71; episodes 2-6 16.313
+    IDENTITY(H1+STOP)  capped     0 of 15360; goal rate 1.0000; metric median 9.73, 90th pct 10.92, max 11.99; raw mean 9.768; first episode 35.24; episodes 2-6 4.674
+    IDENTITY(H2+STOP)  capped     0 of 15360; goal rate 1.0000; metric median 9.73, 90th pct 10.92, max 11.99; raw mean 9.768; first episode 35.24; episodes 2-6 4.674
+    ORACLE             capped     0 of 15360; goal rate 1.0000; metric median 4.00, 90th pct 4.00, max 4.00; raw mean 4.000; first episode 4.00; episodes 2-6 4.000
+  AL96:
+    H2+STOP            capped   381 of 15360; goal rate 0.9752; metric median 54.36, 90th pct 69.39, max 81.74; raw mean 81.445; first episode 191.38; episodes 2-6 59.458
+    H1+STOP            capped  1182 of 15360; goal rate 0.9230; metric median 54.51, 90th pct 71.24, max 99.24; raw mean 110.782; first episode 165.62; episodes 2-6 99.814
+    IDENTITY(H2+STOP)  capped     0 of 15360; goal rate 1.0000; metric median 20.03, 90th pct 23.77, max 28.30; raw mean 20.874; first episode 96.85; episodes 2-6 5.680
+    IDENTITY(H1+STOP)  capped     0 of 15360; goal rate 1.0000; metric median 20.03, 90th pct 23.77, max 28.30; raw mean 20.874; first episode 96.85; episodes 2-6 5.680
+    ORACLE             capped     0 of 15360; goal rate 1.0000; metric median 4.00, 90th pct 4.00, max 4.00; raw mean 4.000; first episode 4.00; episodes 2-6 4.000
+
+4. per label, each carried baseline against its IDENTITY (admission labels)
+  AL24 H1+STOP    B > K on 160, B = K on 0, B < K on 0 of 160; B - K median 7.646, 10th pct 4.135, 90th pct 15.885; labels with B at the oracle 0
+  AL24 H2+STOP    B > K on 160, B = K on 0, B < K on 0 of 160; B - K median 13.094, 10th pct 9.510, 90th pct 18.708; labels with B at the oracle 0
+  AL24 the two IDENTITY arms: identical rows (metric, raw mean, capped, goal rate, diagnostics) on 160 of 160 labels
+  AL96 H2+STOP    B > K on 160, B = K on 0, B < K on 0 of 160; B - K median 34.073, 10th pct 22.958, 90th pct 49.740; labels with B at the oracle 0
+  AL96 H1+STOP    B > K on 160, B = K on 0, B < K on 0 of 160; B - K median 34.625, 10th pct 18.115, 90th pct 50.656; labels with B at the oracle 0
+  AL96 the two IDENTITY arms: identical rows (metric, raw mean, capped, goal rate, diagnostics) on 160 of 160 labels
+  excluded rows: tuning 0, admission 0
+
+5. agent diagnostics on the admission labels (sums over 160 labels x 16 worlds)
+  AL24 H1+STOP            markers 1747; keys seen 72118 (mean 28.2 per world); replayed episodes 0; changes declared 0; archives opened 0
+  AL24 H2+STOP            markers 544; keys seen 119036 (mean 46.5 per world); replayed episodes 0; changes declared 0; archives opened 0
+  AL24 IDENTITY(H1+STOP)  markers 0; keys seen 40676 (mean 15.9 per world); replayed episodes 0; changes declared 0; archives opened 0
+  AL24 IDENTITY(H2+STOP)  markers 0; keys seen 40676 (mean 15.9 per world); replayed episodes 0; changes declared 0; archives opened 0
+  AL96 H2+STOP            markers 2553; keys seen 371403 (mean 145.1 per world); replayed episodes 0; changes declared 0; archives opened 0
+  AL96 H1+STOP            markers 23935; keys seen 207530 (mean 81.1 per world); replayed episodes 0; changes declared 0; archives opened 0
+  AL96 IDENTITY(H2+STOP)  markers 0; keys seen 107254 (mean 41.9 per world); replayed episodes 0; changes declared 0; archives opened 0
+  AL96 IDENTITY(H1+STOP)  markers 0; keys seen 107254 (mean 41.9 per world); replayed episodes 0; changes declared 0; archives opened 0
+
+6. tuning: every configuration, mean metric (40 tuning labels; pruned configurations: phase-1 mean over 10 labels, marked *)
+  AL24 (oracle 4.0000):
+       19.779   H1+STOP
+       23.664   H2+STOP
+       25.926   H1+REPLAY3
+       26.134   H1
+       26.903   H0+REPLAY3
+       28.720   H0+REPLAY2
+       29.999   H1+REPLAY2
+       33.844   H0
+       34.032   H3+STOP
+       36.994   H2+REPLAY3
+       39.975   H2+REPLAY2
+       43.899   H2
+       44.651   H3+REPLAY3
+       46.835   H3+REPLAY2
+       47.109   H0+REPLAY1
+       49.552   H1+REPLAY1
+       56.260   H2+REPLAY1
+       57.320   H3
+       57.786   H3+REPLAY1
+       69.008*  H0+STOP
+  AL96 (oracle 4.0000):
+       55.086   H2+STOP
+       56.548   H1+STOP
+       66.373   H1+REPLAY3
+       76.992   H1+REPLAY2
+       77.201   H1
+       77.250   H3+STOP
+       79.024   H0+REPLAY3
+       82.006   H2+REPLAY3
+       84.545   H0+REPLAY2
+       88.343   H3+REPLAY3
+       91.504   H2+REPLAY2
+       93.382   H3+REPLAY2
+      100.395   H0
+      104.218   H2
+      109.510   H0+REPLAY1
+      110.701   H1+REPLAY1
+      116.572   H3
+      118.823   H2+REPLAY1
+      119.752   H3+REPLAY1
+      128.011   H0+STOP

@@ -1,0 +1,8 @@
+2026-12-01T12:08:36.375Z AL24: 20 configurations, budget 8 h
+2026-12-01T12:23:47.914Z AL24: tuning done; carried H1+STOP and H2+STOP
+2026-12-01T12:30:03.029Z AL24: COMPLETED in 21.4 min: ADMITTED
+2026-12-01T12:30:03.069Z AL96: 20 configurations, budget 48 h
+2026-12-01T14:06:15.342Z AL96: tuning done; carried H2+STOP and H1+STOP
+2026-12-01T15:00:35.143Z AL96: COMPLETED in 150.5 min: ADMITTED
+2026-12-01T15:00:35.181Z statement: ADMITTED: AL24, AL96 — AL24 ADMITTED; AL96 ADMITTED
+2026-12-01T15:00:35.184Z written E:\Projects\OpenSourceLab\repos\mini-flywire\experiments\m18_admission\results\m18_result.json (SHA-256 a8617e6db6799ed32eeab9636c5cff8a658a50ada466bf85346cfe61b507118a)
